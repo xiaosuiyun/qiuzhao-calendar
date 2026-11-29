@@ -1,10 +1,3 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//WorkBuddy//BiShiAnPai//CN
-CALSCALE:GREGORIAN
-METHOD:PUBLISH
-X-WR-CALNAME:秋招笔试安排
-X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
 UID:nanfang-bishi-p1-20261028@workbuddy
 DTSTAMP:20261028T081000Z
@@ -1153,7 +1146,7 @@ UID:ocbc-ceping-20261129@workbuddy
 DTSTAMP:20261124T004500Z
 DTSTART:20261129T155900Z
 DTEND:20261129T161400Z
-SUMMARY:截止：华侨银行 OCBC 在线测评（23:59 已到）
+SUMMARY:截止：华侨银行 OCBC 在线测评（今天11/29 23:59）
 DESCRIPTION:菁英人才项目 Graduate Talent Programme 2027。入口 http
  s://ocbc.maptqcn.com ，Login-ID ncn-p5r-xvu-g8h（专属勿转发）。
  结构：ADEPT-15 性格测评 20-30 分钟 + 认知能力（数字/言语
@@ -1193,7 +1186,7 @@ UID:cmb-cailiao-20261129@workbuddy
 DTSTAMP:20261126T070500Z
 DTSTART:20261129T155900Z
 DTEND:20261129T160000Z
-SUMMARY:截止：招行签约材料提交（23:59 已到）
+SUMMARY:截止：招行签约材料提交（今天11/29 24:00）
 DESCRIPTION:唯一到手 offer（招行上海分行 综合培养生）的
  正式材料环节。提交入口 wjx.top/vm/YmkSuQw.aspx；《签约材
  料须知》百度网盘 pan.baidu.com/s/1X1LJ5t2Q1WMV_hYWXC6S0g 提取码
@@ -1206,30 +1199,11 @@ DESCRIPTION:招行签约材料今晚24:00截止
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:xylc-bishi-20261128@workbuddy
-DTSTAMP:20261127T013700Z
-DTSTART:20261128T120000Z
-DTEND:20261128T140000Z
-SUMMARY:信银理财 在线笔试（20:00-22:00\, 22:00统一收卷）
-DESCRIPTION:登录窗口20:00-20:30\, 超时无法登录视为放弃；120
- 分钟\,22:00系统统一收卷。Chrome100以上+带宽12M；摄像头麦
- 克风全程监控；手机作第二机位放侧后方1-2米(拍屏幕+上
- 半身+双手+桌面)；屏幕共享须选「整个屏幕」。切屏3次
- 即判作弊。登录链接 https://s.51job.com/135Po7 。19:30开始设
- 备测试\,19:50前登录待考。当天为三场日(建行09:30→南网1
- 4:30-17:30→本场20:00)\,17:30后先吃饭再调设备。
-BEGIN:VALARM
-TRIGGER:-PT60M
-ACTION:DISPLAY
-DESCRIPTION:19:00 开始调设备\, 20:00 信银理财笔试开考
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:jianxin-huizhi-20261130@workbuddy
 DTSTAMP:20261128T000000Z
 DTSTART:20261130T000000Z
 DTEND:20261130T001500Z
-SUMMARY:截止：建信基金 面试回复（明早08:00前\, 逾期视为
+SUMMARY:截止：建信基金 面试回复（11/30 08:00前\, 逾期视为
  放弃）
 DESCRIPTION:11/27 19:01 面试邀请函：须登录 job.ccb.com 招聘官
  网「我的通知」在通知详情内选「是/否」\, 直接回复邮
@@ -1260,4 +1234,3 @@ ACTION:DISPLAY
 DESCRIPTION:明晚出发进京\, 后天14:10建信基金面试(北京)
 END:VALARM
 END:VEVENT
-END:VCALENDAR
