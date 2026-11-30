@@ -1,11 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//qiuzhao-calendar//Qiuzhao 2027//CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:秋招笔面安排
+METHOD:PUBLISH
 BEGIN:VEVENT
 UID:nanfang-bishi-p1-20261028@workbuddy
 DTSTAMP:20261028T081000Z
 DTSTART:20261028T103000Z
 DTEND:20261028T130000Z
 SUMMARY:南方基金 在线笔试·场次1（18:30-21:00\, 110分钟）
-DESCRIPTION:三场选一。需先在邮件点"接受笔试邀请"。切屏/
- 截屏2次或中断1次即自动交卷。带身份证核验。
+DESCRIPTION:三场选一。需先在邮件点"接受笔试邀请"。切屏
+ /截屏2次或中断1次即自动交卷。带身份证核验。
 BEGIN:VALARM
 TRIGGER:-PT45M
 ACTION:DISPLAY
@@ -42,8 +48,8 @@ DTSTAMP:20261029T060500Z
 DTSTART:20261029T020000Z
 DTEND:20261029T033000Z
 SUMMARY:招商银行 现场二面（10:00\, 线下）
-DESCRIPTION:陆家嘴环路1088号招银大厦南塔7层面试间1。带身
- 份证\, 提前30分钟签到。10/28 19:58 预约成功。
+DESCRIPTION:陆家嘴环路1088号招银大厦南塔7层面试间1。带
+ 身份证\, 提前30分钟签到。10/28 19:58 预约成功。
 END:VEVENT
 BEGIN:VEVENT
 UID:yongying-mianshi-20261029@workbuddy
@@ -51,8 +57,8 @@ DTSTAMP:20261028T081000Z
 DTSTART:20261029T084400Z
 DTEND:20261029T084500Z
 SUMMARY:截止：永赢基金 线上视频面（16:44前）
-DESCRIPTION:基金会计岗。微信小程序扫码进入\, 中途退出最
- 多再进3次。
+DESCRIPTION:基金会计岗。微信小程序扫码进入\, 中途退出
+ 最多再进3次。
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
@@ -65,8 +71,8 @@ DTSTAMP:20261028T081000Z
 DTSTART:20261029T103000Z
 DTEND:20261029T130000Z
 SUMMARY:南方基金 在线笔试·场次3（18:30-21:00\, 备选）
-DESCRIPTION:三场选一\, 参加一场即可。注意与国泰海通测评
- 20:32截止时间重叠。
+DESCRIPTION:三场选一\, 参加一场即可。注意与国泰海通测
+ 评20:32截止时间重叠。
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -96,9 +102,9 @@ DTSTAMP:20261029T060500Z
 DTSTART;VALUE=DATE:20261030
 SUMMARY:华夏银行 笔试试考窗口开始（10/30 10:00 - 10/31 24:00
  ）
-DESCRIPTION:eztest客户端\, 下载与说明 https://vip.eztest.cn/hxb1101
- / 。试考口令444940\, 准考证号=证件号。务必在10/31前完成
- 试考调设备。
+DESCRIPTION:eztest客户端\, 下载与说明 https://vip.eztest.cn/hxb110
+ 1/ 。试考口令444940\, 准考证号=证件号。务必在10/31前完
+ 成试考调设备。
 END:VEVENT
 BEGIN:VEVENT
 UID:hxb-huizhi-20261030@workbuddy
@@ -119,9 +125,9 @@ UID:shb-shikao-20261030@workbuddy
 DTSTAMP:20261029T234500Z
 DTSTART;VALUE=DATE:20261030
 SUMMARY:上海银行 试考（今天 09:00-22:00\, 仅一次机会）
-DESCRIPTION:上银基金岗。eztest客户端 https://eztest.org/exam/sessi
- on/448021/client/download \, 试考口令448021\, 准考证号310112200207
- 282122。试考后无法再次登录\, 务必今天完成设备+第二视
+DESCRIPTION:上银基金岗。eztest客户端 https://eztest.org/exam/sess
+ ion/448021/client/download \, 试考口令448021\, 准考证号31011220020
+ 7282122。试考后无法再次登录\, 务必今天完成设备+第二视
  角（手机扫码）调试。
 BEGIN:VALARM
 TRIGGER:-PT1H
@@ -168,8 +174,8 @@ DTSTAMP:20261030T113000Z
 DTSTART:20261031T050000Z
 DTEND:20261031T050100Z
 SUMMARY:截止：山西证券 确认参加测评（13:00前）
-DESCRIPTION:点 https://bsurl.cn/v2/AoWPsiBy 反馈是否参加。测评本
- 身是 11/1 8:00-23:59（40分钟）。
+DESCRIPTION:点 https://bsurl.cn/v2/AoWPsiBy 反馈是否参加。测评
+ 本身是 11/1 8:00-23:59（40分钟）。
 BEGIN:VALARM
 TRIGGER:-PT3H
 ACTION:DISPLAY
@@ -184,9 +190,9 @@ DTSTART:20261031T063000Z
 DTEND:20261031T090000Z
 SUMMARY:建行系统一笔试（14:30-17:00）· 建信基金+建行上海
  同场
-DESCRIPTION:同一场考试\, 成绩两家共用。综合类。线下：提
- 前预约考点、打印准考证。不可提前交卷\, 不可返回上
- 一单元。
+DESCRIPTION:同一场考试\, 成绩两家共用。综合类。线下：
+ 提前预约考点、打印准考证。不可提前交卷\, 不可返回
+ 上一单元。
 BEGIN:VALARM
 TRIGGER:-PT4H
 ACTION:DISPLAY
@@ -231,8 +237,8 @@ DTSTAMP:20261028T081000Z
 DTSTART;VALUE=DATE:20261101
 SUMMARY:最晚完成：中国太平线上测评（约40分钟\, 可分3次
  ）
-DESCRIPTION:心理+认知能力测评。约11/1 12:01截止。通行证 132
- 67276721759。
+DESCRIPTION:心理+认知能力测评。约11/1 12:01截止。通行证 13
+ 267276721759。
 END:VEVENT
 BEGIN:VEVENT
 UID:hxb-bishi-20261101@workbuddy
@@ -274,9 +280,9 @@ DTSTAMP:20261030T122700Z
 DTSTART:20261101T140000Z
 DTEND:20261101T140100Z
 SUMMARY:截止：兴业银行 试考调试关闭（11/1 22:00前）
-DESCRIPTION:易考客户端 https://eztest.cn/exam/session/447588/client/do
- wnload \, 试考口令447588\, 准考证号=网申手机号。需手机第
- 二视角监控。正式考试 11/2 19:00-21:00（口令447591）。
+DESCRIPTION:易考客户端 https://eztest.cn/exam/session/447588/client/d
+ ownload \, 试考口令447588\, 准考证号=网申手机号。需手机
+ 第二视角监控。正式考试 11/2 19:00-21:00（口令447591）。
 BEGIN:VALARM
 TRIGGER:-PT4H
 ACTION:DISPLAY
@@ -306,8 +312,8 @@ DTSTART:20261102T100000Z
 DTEND:20261102T113000Z
 SUMMARY:⚠️待定：国新证券 专业笔试（18:00-19:30\, 90分钟
  ）
-DESCRIPTION:双摄监控。通行证 11267667540317\, 链接 https://bsurl.
- cn/v2/vp4YDWmQ 。注意：综合笔试(10/31下午)与建行冲突已放
+DESCRIPTION:双摄监控。通行证 11267667540317\, 链接 https://bsurl
+ .cn/v2/vp4YDWmQ 。注意：综合笔试(10/31下午)与建行冲突已放
  弃\, 官方要求两场都参加；确认回执截止10/30 17:00已过。
  若决定放弃国新可忽略本事件。
 TRANSP:TRANSPARENT
@@ -325,8 +331,8 @@ DESCRIPTION:易考客户端\, 正式口令447591\, 准考证号=网申手
 BEGIN:VALARM
 TRIGGER:-PT1H
 ACTION:DISPLAY
-DESCRIPTION:兴业银行笔试 19:00 开始\, 提前30分钟登录并开手
- 机第二视角
+DESCRIPTION:兴业银行笔试 19:00 开始\, 提前30分钟登录并开
+ 手机第二视角
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-P1D
@@ -379,16 +385,16 @@ DTSTART:20261104T023000Z
 DTEND:20261104T033000Z
 SUMMARY:国泰海通证券 无领导小组面试（10:30\, 线上集体面
  试）
-DESCRIPTION:管培生岗。集体面试（无领导小组）\, 线上视频
- \, 约60分钟（可能延长\, 留缓冲）。11/3 10:31 官方提醒：
- 面试链接 https://app.mokahr.com/su/zzkwhz \, 会议号 742801117 。
- 联系人顾女士 021-63897325 / guyuxi@gtht.com。需改期直接联系
- 。
+DESCRIPTION:管培生岗。集体面试（无领导小组）\, 线上视
+ 频\, 约60分钟（可能延长\, 留缓冲）。11/3 10:31 官方提醒
+ ：面试链接 https://app.mokahr.com/su/zzkwhz \, 会议号 742801117 
+ 。联系人顾女士 021-63897325 / guyuxi@gtht.com。需改期直接联
+ 系。
 BEGIN:VALARM
 TRIGGER:-PT2H
 ACTION:DISPLAY
-DESCRIPTION:国泰海通无领导面试 10:30（腾讯会议\, 提前进会
- ）
+DESCRIPTION:国泰海通无领导面试 10:30（腾讯会议\, 提前进
+ 会）
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-P1D
@@ -401,11 +407,11 @@ UID:citicc-intl-huizhi-20261104@workbuddy
 DTSTAMP:20261103T133000Z
 DTSTART:20261104T040000Z
 DTEND:20261104T040100Z
-SUMMARY:截止：中信建投(国际) 笔试回执（11/4 12:00前点「准
- 时参加」）
-DESCRIPTION:预通知邮件内「准时参加 / 放弃」按钮\, 11/4 12:0
- 0 前必须点。笔试：11/7(周六)19:00-21:30\, 约150分钟。⚠️ 
- 与南京证券笔试(11/7 18:30-20:30)硬冲突\, 需二选一。
+SUMMARY:截止：中信建投(国际) 笔试回执（11/4 12:00前点「
+ 准时参加」）
+DESCRIPTION:预通知邮件内「准时参加 / 放弃」按钮\, 11/4 12:
+ 00 前必须点。笔试：11/7(周六)19:00-21:30\, 约150分钟。⚠️
+  与南京证券笔试(11/7 18:30-20:30)硬冲突\, 需二选一。
 BEGIN:VALARM
 TRIGGER:-PT18H
 ACTION:DISPLAY
@@ -419,8 +425,8 @@ DTSTAMP:20261102T133000Z
 DTSTART:20261104T110000Z
 DTEND:20261104T123000Z
 SUMMARY:申万宏源 正式笔试（19:00-20:30\, 双机位）
-DESCRIPTION:集团及证券公司2027校招。专属网址 https://bsurl.cn
- /v2/lTuUDhco 。4个部分总限时90分钟（第1部分60分钟\, 2-4部
+DESCRIPTION:集团及证券公司2027校招。专属网址 https://bsurl.c
+ n/v2/lTuUDhco 。4个部分总限时90分钟（第1部分60分钟\, 2-4部
  分共30分钟）。提前15分钟登录\, 开考超15分钟不可登录
  。考前测试 11/4 18:00 关闭。需填考试意向问卷 https://v.wjx
  .cn/vm/wFCBHsw.aspx 。Chrome86+\, 身份证拍照\, 手机45度斜后上
@@ -442,11 +448,11 @@ UID:shns-ceping-20261104@workbuddy
 DTSTAMP:20261102T133000Z
 DTSTART:20261104T155900Z
 DTEND:20261104T160000Z
-SUMMARY:截止：上海农商银行 在线测评+AI面试（11/4 23:59前\,
-  约1.5h）
-DESCRIPTION:业务储备生（科创金融方向）。地址 https://bsurl.
- cn/v2/jyHEKPdC 。AI面试+在线笔试统一完成\, 全程约1.5小时\,
-  须在该时间段内"完成"作答。双机位（电脑主机位+手机
+SUMMARY:截止：上海农商银行 在线测评+AI面试（11/4 23:59前\
+ , 约1.5h）
+DESCRIPTION:业务储备生（科创金融方向）。地址 https://bsurl
+ .cn/v2/jyHEKPdC 。AI面试+在线笔试统一完成\, 全程约1.5小时\
+ , 须在该时间段内"完成"作答。双机位（电脑主机位+手机
  辅机位）\, Chrome最新版。⚠️ 11/4 白天已有国泰海通面
  试与申万宏源笔试 → 建议 11/3 提前做完。
 BEGIN:VALARM
@@ -461,10 +467,10 @@ UID:boc-ai-20261104@workbuddy
 DTSTAMP:20261102T133000Z
 DTSTART:20261104T155900Z
 DTEND:20261104T160000Z
-SUMMARY:截止：中国银行上海分行 AI面试+线上测评（11/4 24:0
- 0前）
-DESCRIPTION:AI面试30分钟（https://boc-ai2027.applyoffer.com \,仅PC/Ch
- rome）+ 线上测评60分钟（https://at.hracyun.com/evaPc/login/507 \,
+SUMMARY:截止：中国银行上海分行 AI面试+线上测评（11/4 24:
+ 00前）
+DESCRIPTION:AI面试30分钟（https://boc-ai2027.applyoffer.com \,仅PC/C
+ hrome）+ 线上测评60分钟（https://at.hracyun.com/evaPc/login/507 \,
  手机号+短信验证码）。官方建议提前6小时提交。⚠️ 11
  /4 白天已排满 → 建议 11/3 完成。
 BEGIN:VALARM
@@ -480,10 +486,10 @@ DTSTAMP:20261103T133000Z
 DTSTART:20261104T155900Z
 DTEND:20261104T160000Z
 SUMMARY:截止：中国寰球工程 AI面试（11/4 23:59前）
-DESCRIPTION:已通过简历初筛。仅电脑端作答\, 双摄像头监控
- （手机放侧后方45度）。身份证核验\, Chrome/Edge最新版\, 
- 禁耳机/智能眼镜。链接 https://bsurl.cn/v2/E6pFEKl7 。限登录
- 与切屏次数。约需 30-40 分钟。
+DESCRIPTION:已通过简历初筛。仅电脑端作答\, 双摄像头监
+ 控（手机放侧后方45度）。身份证核验\, Chrome/Edge最新版\
+ , 禁耳机/智能眼镜。链接 https://bsurl.cn/v2/E6pFEKl7 。限登
+ 录与切屏次数。约需 30-40 分钟。
 BEGIN:VALARM
 TRIGGER:-PT20H
 ACTION:DISPLAY
@@ -497,8 +503,8 @@ DTSTART:20261104T155900Z
 DTEND:20261104T160000Z
 SUMMARY:截止：昆仑能源 信息补充收集表（今天 24:00\, 5分
  钟）
-DESCRIPTION:腾讯文档表单 https://docs.qq.com/form/page/DSkx0ZEpka29hV
- mVF 。不晚于 11/4 24:00 填写\, 逾期以中石油平台简历为准
+DESCRIPTION:腾讯文档表单 https://docs.qq.com/form/page/DSkx0ZEpka29h
+ VmVF 。不晚于 11/4 24:00 填写\, 逾期以中石油平台简历为准
  。填完顺手把昆仑能源 AI 面试也排上（窗口至 11/5 24:00
  ）。
 BEGIN:VALARM
@@ -513,9 +519,9 @@ UID:njzq-monikao-20261105@workbuddy
 DTSTAMP:20261030T113000Z
 DTSTART;VALUE=DATE:20261105
 SUMMARY:南京证券 模拟笔试窗口开始（11/5 9:00 - 11/6 23:00）
-DESCRIPTION:eztest客户端 https://eztest.cn/exam/session/447436/client/do
- wnload \, 模拟口令447436\, 准考证号=证件号。模拟后别卸载
- 客户端。正式考试 11/7 18:30-20:30\, 口令447449。
+DESCRIPTION:eztest客户端 https://eztest.cn/exam/session/447436/client/d
+ ownload \, 模拟口令447436\, 准考证号=证件号。模拟后别卸
+ 载客户端。正式考试 11/7 18:30-20:30\, 口令447449。
 BEGIN:VALARM
 TRIGGER:-PT12H
 ACTION:DISPLAY
@@ -547,10 +553,10 @@ DTSTAMP:20261104T050600Z
 DTSTART:20261105T070000Z
 DTEND:20261105T080000Z
 SUMMARY:华安证券 笔试（15:00-16:00\, 线上闭卷）
-DESCRIPTION:仅电脑作答（带摄像头）\, Chrome 44+ / IE11+。入口
-  https://hahr.hazq.com:8083/eip4ha-hyapp/examManage/login 。提前登录
- 或开考15分钟后登录均无效 → 14:50 前进系统。技术电话 
- 0551-65980279。
+DESCRIPTION:仅电脑作答（带摄像头）\, Chrome 44+ / IE11+。入
+ 口 https://hahr.hazq.com:8083/eip4ha-hyapp/examManage/login 。提前登
+ 录或开考15分钟后登录均无效 → 14:50 前进系统。技术电
+ 话 0551-65980279。
 BEGIN:VALARM
 TRIGGER:-PT1H
 ACTION:DISPLAY
@@ -563,10 +569,10 @@ DTSTAMP:20261101T011500Z
 DTSTART:20261105T151400Z
 DTEND:20261105T151500Z
 SUMMARY:截止：德勤 在线测评（11/5 23:14前\, 约2小时）
-DESCRIPTION:Analyst - Artificial Intelligence & Data - Consulting - SH。Co
- gnitive Ability(IQCAT+HPT) 58分钟（需计算器+纸笔）+ Personality 
- 30分钟 + Digital Intelligence 15分钟。可电脑或手机\, Chrome/Fir
- efox\, 网速≥4M。计时不可暂停。建议 11/3 终面后或 11/1 
+DESCRIPTION:Analyst - Artificial Intelligence & Data - Consulting - SH。C
+ ognitive Ability(IQCAT+HPT) 58分钟（需计算器+纸笔）+ Personality
+  30分钟 + Digital Intelligence 15分钟。可电脑或手机\, Chrome/Fi
+ refox\, 网速≥4M。计时不可暂停。建议 11/3 终面后或 11/1 
  下午完成。
 BEGIN:VALARM
 TRIGGER:-P1D
@@ -598,8 +604,8 @@ DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:待办：埃森哲网申完成 + 信银理财简历补全（新来
  的两封）
-DESCRIPTION:① 埃森哲 AI未来分析师成长计划（AI-Native Analyst
-  Program）网申登记表\, 11/4 17:07 通知\, 不完成会失去笔试
+DESCRIPTION:① 埃森哲 AI未来分析师成长计划（AI-Native Analys
+ t Program）网申登记表\, 11/4 17:07 通知\, 不完成会失去笔试
  面试资格；② 信银理财 交易方向\, 补全简历链接 xyz.51jo
  b.com/External/Apply.aspx?CtmID=8140717。均无明确截止\, 但尽快
  完成。
@@ -611,10 +617,10 @@ DTSTART:20261106T020000Z
 DTEND:20261106T020100Z
 SUMMARY:截止：上海银行 AI测评（11/6 10:00前\, 40分钟手机扫
  码）
-DESCRIPTION:已通过上银笔试。手机微信扫码作答（非鸿蒙更
- 稳）\, 开启摄像头麦克风\, 手持身份证拍照。登录/切出/
- 截图均限次数\, 超限邀请失效。建议上午做避开晚间高
- 峰。客服 400-650-6886 / recruit@bosc.cn。
+DESCRIPTION:已通过上银笔试。手机微信扫码作答（非鸿蒙
+ 更稳）\, 开启摄像头麦克风\, 手持身份证拍照。登录/切
+ 出/截图均限次数\, 超限邀请失效。建议上午做避开晚间
+ 高峰。客服 400-650-6886 / recruit@bosc.cn。
 BEGIN:VALARM
 TRIGGER:-PT20H
 ACTION:DISPLAY
@@ -627,10 +633,10 @@ UID:cmszjh-reply-20261107@workbuddy
 DTSTAMP:20261105T093000Z
 DTSTART:20261107T040000Z
 DTEND:20261107T040100Z
-SUMMARY:截止：招商证券投行委 面试回复邮件（11/7 12:00前\,
-  附word简历）
-DESCRIPTION:面试 11/13 10:30 浦东博航路68号招商局上海中心5F 
- 519。回复主题"江雨濛-参加面试-应聘岗位"\, 附完整简历
+SUMMARY:截止：招商证券投行委 面试回复邮件（11/7 12:00前\
+ , 附word简历）
+DESCRIPTION:面试 11/13 10:30 浦东博航路68号招商局上海中心5F
+  519。回复主题"江雨濛-参加面试-应聘岗位"\, 附完整简历
  模板word版\, 面试当天打印6份纸质简历\, 准备2分钟自我
  介绍。联系人陈金荆 0755-8308-1355 / chenjinjing@cmschina.com.cn
  。未按时回复=默认放弃。
@@ -669,8 +675,8 @@ UID:citicc-intl-bishi-20261107@workbuddy
 DTSTAMP:20261103T133000Z
 DTSTART:20261107T110000Z
 DTEND:20261107T133000Z
-SUMMARY:⚠️冲突：中信建投(国际) 在线统一笔试（19:00-21:3
- 0\, 150分钟）
+SUMMARY:⚠️冲突：中信建投(国际) 在线统一笔试（19:00-21:
+ 30\, 150分钟）
 DESCRIPTION:与南京证券笔试(11/7 18:30-20:30)完全重叠90分钟\, 
  只能二选一。需 11/4 12:00 前点「准时参加」回执。正式
  通知后续发邮件（把 51job/51service 设白名单）\, 咨询 zxjtz
@@ -678,14 +684,14 @@ DESCRIPTION:与南京证券笔试(11/7 18:30-20:30)完全重叠90分钟\,
 BEGIN:VALARM
 TRIGGER:-PT3H
 ACTION:DISPLAY
-DESCRIPTION:中信建投(国际)笔试 19:00 开始（与南京证券冲突
- \, 确认选哪场）
+DESCRIPTION:中信建投(国际)笔试 19:00 开始（与南京证券冲
+ 突\, 确认选哪场）
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:明天 19:00 中信建投(国际)笔试（与南京证券冲突
- ）
+DESCRIPTION:明天 19:00 中信建投(国际)笔试（与南京证券冲
+ 突）
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -693,12 +699,12 @@ UID:shjy-bishi-20261107@workbuddy
 DTSTAMP:20261105T093000Z
 DTSTART:20261107T110500Z
 DTEND:20261107T120500Z
-SUMMARY:⚠️冲突：上海交易集团 在线笔试（19:05-20:05窗口\
- , 60分钟）
-DESCRIPTION:集团管理培训生（产权业务类）。与中信建投国
- 际19:00-21:30\, 南京证券18:30-20:30三方完全冲突\, 只能选一
- 场。专属链接 s.51job.com/1Sh2GO \, Chrome/火狐\, 摄像头全程
- 监测\, 带宽≥6M。确认/放弃回执：s.51job.com/2OQSGG。
+SUMMARY:⚠️冲突：上海交易集团 在线笔试（19:05-20:05窗口
+ \, 60分钟）
+DESCRIPTION:集团管理培训生（产权业务类）。与中信建投
+ 国际19:00-21:30\, 南京证券18:30-20:30三方完全冲突\, 只能选
+ 一场。专属链接 s.51job.com/1Sh2GO \, Chrome/火狐\, 摄像头全
+ 程监测\, 带宽≥6M。确认/放弃回执：s.51job.com/2OQSGG。
 BEGIN:VALARM
 TRIGGER:-PT60M
 ACTION:DISPLAY
@@ -729,8 +735,8 @@ UID:cmbsh-jianli-20261107@workbuddy
 DTSTAMP:20261106T124000Z
 DTSTART:20261107T160000Z
 DTEND:20261107T160100Z
-SUMMARY:截止：招商银行上海分行 简历信息确认+问卷（11/7 
- 24:00前）
+SUMMARY:截止：招商银行上海分行 简历信息确认+问卷（11/7
+  24:00前）
 DESCRIPTION:问卷 https://www.wjx.cn/resultquery.aspx?activity=396220168 
  。上海分行人力资源部 career_cmbsh@126.com。终面（11/3）后
  的流程环节\, 务必按时回复。
@@ -745,8 +751,8 @@ UID:ubs-ot-20261108@workbuddy
 DTSTAMP:20261104T050600Z
 DTSTART:20261107T162000Z
 DTEND:20261107T162100Z
-SUMMARY:最晚完成：UBS 在线测评（11/8 00:20前\, 40分钟不可重
- 考）
+SUMMARY:最晚完成：UBS 在线测评（11/8 00:20前\, 40分钟不可
+ 重考）
 DESCRIPTION:UBS 2027 Graduate Talent Program - Global Banking - Hong Kong
  （342449BR / candidate 6066046）。两个测评：UBS Culture Match + Ju
  nior Talent Cognitive（数字/语言/逻辑）\, 共约40分钟。不允
@@ -763,8 +769,8 @@ UID:ccb-xingce-20261108@workbuddy
 DTSTAMP:20261104T050600Z
 DTSTART:20261108T040000Z
 DTEND:20261108T040100Z
-SUMMARY:截止：建设银行 统一性格测评（11/8 12:00前\, 30分钟
- 电脑作答）
+SUMMARY:截止：建设银行 统一性格测评（11/8 12:00前\, 30分
+ 钟电脑作答）
 DESCRIPTION:链接 https://s.51job.com/2htohJ （专属勿转发）。必
  须笔记本电脑/台式机\, 禁用手机Pad\, 需摄像头\, Chrome/Fir
  efox\, 带宽≥4M。点"开始答题"即倒计时30分钟不可暂停。
@@ -781,14 +787,14 @@ UID:db-jobsim-20261108@workbuddy
 DTSTAMP:20261104T082500Z
 DTSTART:20261108T074900Z
 DTEND:20261108T081900Z
-SUMMARY:截止：德意志银行 Job Simulation 测评（11/8 16:19前\, 20
- -40分钟视频行为面）
-DESCRIPTION:2027 DB Graduate Programme - Corporate Bank - Shanghai。Cappfi
- nity 平台\, 行为测评+视频作答（不能提问）\, 约20-40分钟
- 。电脑/笔记本优先\, Chrome最新版最佳\, 必须开启音频。
- 一旦开始不能重开\, 未提交前可保存退出续做\, 禁用返
- 回键。建议 11/6 白天做完。技术问题走 Cappfinity 支持页
- 。
+SUMMARY:截止：德意志银行 Job Simulation 测评（11/8 16:19前\, 2
+ 0-40分钟视频行为面）
+DESCRIPTION:2027 DB Graduate Programme - Corporate Bank - Shanghai。Cappf
+ inity 平台\, 行为测评+视频作答（不能提问）\, 约20-40分
+ 钟。电脑/笔记本优先\, Chrome最新版最佳\, 必须开启音频
+ 。一旦开始不能重开\, 未提交前可保存退出续做\, 禁用
+ 返回键。建议 11/6 白天做完。技术问题走 Cappfinity 支持
+ 页。
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
@@ -808,10 +814,10 @@ DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261124
 SUMMARY:中国银行上海分行 线下面试窗口（11/9-11/23\, 待预
  约具体时间）
-DESCRIPTION:外滩大楼5楼（黄浦区滇池路74号）。岗位：营业
- 网点业务岗（营销服务）。正装、提前15分钟签到、带身
- 份证+黑色水笔、禁带电子设备。11/7 24:00 前须在 boc2027.ap
- plyoffer.com 预约具体日期。
+DESCRIPTION:外滩大楼5楼（黄浦区滇池路74号）。岗位：营
+ 业网点业务岗（营销服务）。正装、提前15分钟签到、带
+ 身份证+黑色水笔、禁带电子设备。11/7 24:00 前须在 boc2027
+ .applyoffer.com 预约具体日期。
 END:VEVENT
 BEGIN:VEVENT
 UID:taiping-ai-mianshi-20261112@workbuddy
@@ -860,8 +866,8 @@ UID:sinochem-wenjuan-20261110@workbuddy
 DTSTAMP:20261110T012500Z
 DTSTART:20261110T160000Z
 DTEND:20261110T160500Z
-SUMMARY:截止：中国中化审计中心 无领导面试意向问卷（今
- 天24:00\, 逾期默认线上）
+SUMMARY:截止：中国中化审计中心 无领导面试意向问卷（
+ 今天24:00\, 逾期默认线上）
 DESCRIPTION:11/9 18:13 通知。已过简历筛选\, 进入无领导小组
  面试。主场地北京\, 可选赴京线下或线上视频；官方更
  推荐线下（现场互动更充分）。问卷 https://v.wjx.cn/vm/tAGl8
@@ -897,10 +903,10 @@ DTSTAMP:20261112T004000Z
 DTSTART:20261112T005500Z
 DTEND:20261112T010000Z
 SUMMARY:截止：申万宏源 岗位调剂意向问卷（今天09:00前）
-DESCRIPTION:11/11 14:47 通知：笔试未过、未进面试，但分支机
- 构条线有缺口，征集调剂意愿。11/12 09:00 前填 https://v.wjx
- .cn/vm/PAN9VGa.aspx （只可提交一次，慎重选岗）。逾期视为
- 放弃调剂资格。
+DESCRIPTION:11/11 14:47 通知：笔试未过、未进面试，但分支
+ 机构条线有缺口，征集调剂意愿。11/12 09:00 前填 https://v.
+ wjx.cn/vm/PAN9VGa.aspx （只可提交一次，慎重选岗）。逾期视
+ 为放弃调剂资格。
 BEGIN:VALARM
 TRIGGER:-PT20M
 ACTION:DISPLAY
@@ -952,8 +958,8 @@ DTSTART:20261113T023000Z
 DTEND:20261113T040000Z
 SUMMARY:招商证券投行委 现场面试（10:30\, 浦东招商局上海
  中心5F 519）
-DESCRIPTION:2027校招面试。提前10分钟签到。带6份纸质简历\,
-  2分钟自我介绍（基本情况+投行相关技能优势）。地址
+DESCRIPTION:2027校招面试。提前10分钟签到。带6份纸质简历\
+ , 2分钟自我介绍（基本情况+投行相关技能优势）。地址
  ：浦东新区博航路68号招商局上海中心5楼519会议室。需
  已回复邮件确认。
 BEGIN:VALARM
@@ -974,11 +980,11 @@ DTSTAMP:20261106T124000Z
 DTSTART:20261113T060000Z
 DTEND:20261113T080000Z
 SUMMARY:中国邮政 联合校招 笔试（14:00-16:00\, 线上双摄）
-DESCRIPTION:准考证/正式网址 https://t.weicewang.com/notify/38386 。
- 需 Win10/11 或 Mac10.15.6+\, Chrome 或 360极速\, 手机微信扫码
- 第二视角。13:00 可登录\, 14:30 后不得登录\, 单元单独计
- 时提交后不可返回。⚠️ 同日 10:30 有招商证券现场面试
- （浦东）\, 面试后须赶回家。
+DESCRIPTION:准考证/正式网址 https://t.weicewang.com/notify/38386 
+ 。需 Win10/11 或 Mac10.15.6+\, Chrome 或 360极速\, 手机微信扫
+ 码第二视角。13:00 可登录\, 14:30 后不得登录\, 单元单独
+ 计时提交后不可返回。⚠️ 同日 10:30 有招商证券现场面
+ 试（浦东）\, 面试后须赶回家。
 BEGIN:VALARM
 TRIGGER:-PT90M
 ACTION:DISPLAY
@@ -991,8 +997,8 @@ UID:shrcb-zhongmian-20261114@workbuddy
 DTSTAMP:20261112T100000Z
 DTSTART:20261114T010000Z
 DTEND:20261114T030000Z
-SUMMARY:上海农商银行 现场终面（09:00\, 外滩SOHO B栋1702\, 提
- 前10分钟签到\, 正装）
+SUMMARY:上海农商银行 现场终面（09:00\, 外滩SOHO B栋1702\, 
+ 提前10分钟签到\, 正装）
 DESCRIPTION:需带：身份证+本科硕士成绩单(原件)+JHU在读证
  明/学生卡+本科毕业证学位证+亲属回避及经商办申报表(
  打印手填)。带复印件。
@@ -1001,29 +1007,30 @@ BEGIN:VEVENT
 UID:meituan-deadline-20261117@workbuddy
 DTSTAMP:20261028T081000Z
 DTSTART;VALUE=DATE:20261117
-SUMMARY:最晚完成：美团综合能力测试（60分钟\, 建议11/17前
- ）
-DESCRIPTION:牛客平台\, 摄像头全程开启\, 链接 https://hr.nowcod
- er.com/v1/s/twsS8aDY 。10/30 又发催办（有效期按新邮件顺延\,
-  约11/29）\, 但建议 11/17 前做完。
+SUMMARY:最晚完成：美团综合能力测试（60分钟\, 建议11/17
+ 前）
+DESCRIPTION:牛客平台\, 摄像头全程开启\, 链接 https://hr.nowco
+ der.com/v1/s/twsS8aDY 。10/30 又发催办（有效期按新邮件顺延\
+ , 约11/29）\, 但建议 11/17 前做完。
 END:VEVENT
 BEGIN:VEVENT
 UID:sinochem-wulingdao-20261117@workbuddy
 DTSTAMP:20261112T004000Z
 DTSTART:20261117T070000Z
 DTEND:20261117T074500Z
-SUMMARY:中国中化 审计中心-境外审计 无领导小组面试（15:0
- 0-15:45）
-DESCRIPTION:已预约成功（11/11 15:42 确认）。线上视频：华为
- 云会议 会议号 985 236 522，电脑端下载App登录；或 https://m
- obile.sinochem.com/EasyMeeting/#/j/985236522 。14:45（提前15分钟）
- 进入等候间，先测麦克风摄像头。约45分钟。联系人 燕
- 女士 0312-5568510 / 19333337218。保密：不得泄露面试内容。
+SUMMARY:中国中化 审计中心-境外审计 无领导小组面试（15:
+ 00-15:45）
+DESCRIPTION:已预约成功（11/11 15:42 确认）。线上视频：华
+ 为云会议 会议号 985 236 522，电脑端下载App登录；或 https:
+ //mobile.sinochem.com/EasyMeeting/#/j/985236522 。14:45（提前15分钟
+ ）进入等候间，先测麦克风摄像头。约45分钟。联系人 
+ 燕女士 0312-5568510 / 19333337218。保密：不得泄露面试内容
+ 。
 BEGIN:VALARM
 TRIGGER:-PT45M
 ACTION:DISPLAY
-DESCRIPTION:中化无领导 15:00（14:45进等候间，华为云会议 985
-  236 522）
+DESCRIPTION:中化无领导 15:00（14:45进等候间，华为云会议 98
+ 5 236 522）
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1031,20 +1038,20 @@ UID:huaxia-mianshi-20261117@workbuddy
 DTSTAMP:20261116T011600Z
 DTSTART:20261117T090000Z
 DTEND:20261117T100000Z
-SUMMARY:华夏银行上海分行 线上面试（无领导小组，17:00-18:
- 00）
-DESCRIPTION:已通过笔试（11/13 14:20 通知）。腾讯会议 398-579-
- 637，入会密码 1117；链接 https://meeting.tencent.com/dm/q8g8KnzHX7
- 8c 。16:50（提前10分钟）进会。联系人 陈老师 微信 1502686
- 5894。⚠️ 原要求 11/14 17:00 前回复「接受面试」，回复
+SUMMARY:华夏银行上海分行 线上面试（无领导小组，17:00-18
+ :00）
+DESCRIPTION:已通过笔试（11/13 14:20 通知）。腾讯会议 398-579
+ -637，入会密码 1117；链接 https://meeting.tencent.com/dm/q8g8KnzHX
+ 78c 。16:50（提前10分钟）进会。联系人 陈老师 微信 150268
+ 65894。⚠️ 原要求 11/14 17:00 前回复「接受面试」，回复
  已超时 → 必须提前确认场次仍有效。⚠️ 与同日 15:00-1
  5:45 中化无领导仅隔 1 小时 15 分，中化结束立刻切会议
  。
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:华夏银行无领导 17:00（16:50 进腾讯会议 398-579-637
- ）
+DESCRIPTION:华夏银行无领导 17:00（16:50 进腾讯会议 398-579-63
+ 7）
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1052,13 +1059,13 @@ UID:boc-mianshi-20261120@workbuddy
 DTSTAMP:20261110T012500Z
 DTSTART:20261120T010000Z
 DTEND:20261120T020000Z
-SUMMARY:中国银行上海分行 线下面试（11/20 09:00-10:00 已预约
- ）
-DESCRIPTION:岗位：营业网点业务岗（营销服务）。地点：中
- 国银行外滩大楼5楼\, 黄浦区滇池路74号（入口在滇池路
- ）。正装、提前15分钟签到；带身份证 + 黑色水笔；严禁
- 携带手机/耳机/电子手表/智能眼镜。地铁2/10号线南京东
- 路站。紧急联系 13818490098。
+SUMMARY:中国银行上海分行 线下面试（11/20 09:00-10:00 已预
+ 约）
+DESCRIPTION:岗位：营业网点业务岗（营销服务）。地点：
+ 中国银行外滩大楼5楼\, 黄浦区滇池路74号（入口在滇池
+ 路）。正装、提前15分钟签到；带身份证 + 黑色水笔；严
+ 禁携带手机/耳机/电子手表/智能眼镜。地铁2/10号线南京
+ 东路站。紧急联系 13818490098。
 BEGIN:VALARM
 TRIGGER:-PT20H
 ACTION:DISPLAY
@@ -1072,10 +1079,10 @@ DTSTAMP:20261120T013500Z
 DTSTART:20261124T120000Z
 DTEND:20261124T123000Z
 SUMMARY:截止：国投证券 债权业务岗（上海）线上测评 20:00
-DESCRIPTION:已通过简历筛选，进入线上通用能力测评。窗口
-  11/19 20:00 - 11/24 20:00。多个子测试各自限时，需预留完整
- 时间（约60-90分钟），安静环境一次做完。链接在 11/19 19
- :45 邮件内「开始测评」。
+DESCRIPTION:已通过简历筛选，进入线上通用能力测评。窗
+ 口 11/19 20:00 - 11/24 20:00。多个子测试各自限时，需预留完
+ 整时间（约60-90分钟），安静环境一次做完。链接在 11/19
+  19:45 邮件内「开始测评」。
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
@@ -1087,8 +1094,8 @@ UID:dfyh-bishi-20261202@workbuddy
 DTSTAMP:20261119T034300Z
 DTSTART:20261202T070000Z
 DTEND:20261202T080000Z
-SUMMARY:大丰银行（澳门）线下笔试（12/2 周三 15:00\, 1 小时
- ）
+SUMMARY:大丰银行（澳门）线下笔试（12/2 周三 15:00\, 1 小
+ 时）
 DESCRIPTION:澳门新口岸宋玉生广场418号大丰银行总行大厦16
  楼人力资源部。提前15分钟到\, 逾时30分钟除名。带实体
  身份证件\, 自备笔\, 禁一切电子设备（含计算器）。⚠
@@ -1105,10 +1112,10 @@ UID:icbcsh-mianshi-20261203@workbuddy
 DTSTAMP:20261119T034300Z
 DTSTART:20261203T043000Z
 DTEND:20261203T073000Z
-SUMMARY:工商银行上海分行 线下面试（12/3 周四 12:30 签到\, 
- 预留 3 小时）
-DESCRIPTION:已过笔试入围【金融通才】岗。徐汇区漕宝路100
- 号 工银研修中心（上海）。带身份证原件。签到后至少
+SUMMARY:工商银行上海分行 线下面试（12/3 周四 12:30 签到\,
+  预留 3 小时）
+DESCRIPTION:已过笔试入围【金融通才】岗。徐汇区漕宝路10
+ 0号 工银研修中心（上海）。带身份证原件。签到后至少
  预留3小时面试候场。迟到半小时以上无法安排本场。改
  期须邮件 recruit@sh.icbc.com.cn 说明（可改 11/25-12/8 工作日
  ）。
@@ -1124,17 +1131,17 @@ UID:nesc-chumian-20261124@workbuddy
 DTSTAMP:20261124T004500Z
 DTSTART:20261124T010000Z
 DTEND:20261124T013000Z
-SUMMARY:🔴 东北证券 产品分析支持岗 视频初面（今天，时
- 段待群通知）
-DESCRIPTION:11/23 10:32 邮件只说"本周二11月24日"，未给具体时
- 间。第一步：打开该邮件，扫附件「产品分析支持岗面
- 试群.png」二维码进微信群，改真名后看群内时段。岗位
- ：金融产品部·产品分析支持岗(J14083)，基金/资管产品筛
- 选评价、业绩归因、FOF、准入材料。准备：1分钟自我介
- 绍、怎么看一只基金好坏（同类可比+风险调整收益+回撤
- +风格稳定+规模流动性+经理稳定性）、因子分析与数据
- 异常检测案例。视频面提前10分钟进会议室，摄像头开、
- 纯色背景、手机静音、纸质简历2份。
+SUMMARY:🔴 东北证券 产品分析支持岗 视频初面（今天，
+ 时段待群通知）
+DESCRIPTION:11/23 10:32 邮件只说"本周二11月24日"，未给具体
+ 时间。第一步：打开该邮件，扫附件「产品分析支持岗
+ 面试群.png」二维码进微信群，改真名后看群内时段。岗
+ 位：金融产品部·产品分析支持岗(J14083)，基金/资管产品
+ 筛选评价、业绩归因、FOF、准入材料。准备：1分钟自我
+ 介绍、怎么看一只基金好坏（同类可比+风险调整收益+回
+ 撤+风格稳定+规模流动性+经理稳定性）、因子分析与数
+ 据异常检测案例。视频面提前10分钟进会议室，摄像头开
+ 、纯色背景、手机静音、纸质简历2份。
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
@@ -1142,32 +1149,14 @@ DESCRIPTION:东北证券视频初面：先确认群内时段，进会议室
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sinochem-ermian-20261130@workbuddy
-DTSTAMP:20261126T070500Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:中国中化 审计中心-境外审计岗 二面（11/30 周一\, 
- 线上华为云）
-DESCRIPTION:具体时段以 11/26 预约为准（场次 11/26 24:00 前约
- ）。提前10分钟进等候间调音视频。备点：境外审计=审
- 计程序+内控+跨境合规；ACCA+申能再授信报告（财务分析/
- 风险定价）直接迁移。燕女士 0312-5568510 / 19333337218。
-BEGIN:VALARM
-TRIGGER:-PT14H
-ACTION:DISPLAY
-DESCRIPTION:明天中化境外审计岗二面（线上华为云\, 时段见
- 预约）
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:jianxin-mianshi-20261204@workbuddy
 DTSTAMP:20261128T000000Z
 DTSTART:20261204T061000Z
 DTEND:20261204T080000Z
-SUMMARY:建信基金 客户经理岗 面试（12/4 14:10 北京英蓝国际
- ）
-DESCRIPTION:结构化面试约10分钟\, 14:10前到达。当前在内地\,
-  按通知为现场面试\, 形式不可调整：北京西城区金融大
+SUMMARY:建信基金 客户经理岗 面试（12/4 14:10 北京英蓝国
+ 际）
+DESCRIPTION:结构化面试约10分钟\, 14:10前到达。当前在内地\
+ , 按通知为现场面试\, 形式不可调整：北京西城区金融大
  街7号英蓝国际16层(地铁2号线阜成门站C口南行300米)。带
  身份证原件。前夜12/3工行上海面试12:30结束即出发进京(
  高铁约4.5h或飞机)。回复须11/30 08:00前在 job.ccb.com 通知详
@@ -1178,3 +1167,4 @@ ACTION:DISPLAY
 DESCRIPTION:明晚出发进京\, 后天14:10建信基金面试(北京)
 END:VALARM
 END:VEVENT
+END:VCALENDAR
