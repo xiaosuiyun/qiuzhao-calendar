@@ -6,24 +6,7 @@ X-WR-CALNAME:秋招笔面安排
 METHOD:PUBLISH
 
 
-BEGIN:VEVENT
-UID:dfyh-bishi-20261202@workbuddy
-DTSTAMP:20261119T034300Z
-DTSTART:20261202T070000Z
-DTEND:20261202T080000Z
-SUMMARY:大丰银行（澳门）线下笔试（12/2 周三 15:00\, 1 小
- 时）
-DESCRIPTION:澳门新口岸宋玉生广场418号大丰银行总行大厦16
- 楼人力资源部。提前15分钟到\, 逾时30分钟除名。带实体
- 身份证件\, 自备笔\, 禁一切电子设备（含计算器）。⚠
- ️次日 12/3 12:30 有工行上海面试\, 考完需当天返沪。
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:明天 15:00 大丰银行澳门笔试（提前订好沪澳往
- 返）
-END:VALARM
-END:VEVENT
+
 BEGIN:VEVENT
 UID:icbcsh-mianshi-20261203@workbuddy
 DTSTAMP:20261119T034300Z
@@ -88,24 +71,28 @@ DESCRIPTION:明天13:00中信金融资产二面（北京现场\, 与工行
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:verify-deadline-20261202@workbuddy
-DTSTAMP:20261202T035300Z
-DTSTART:20261202T120000Z
-DTEND:20261202T121500Z
-SUMMARY:今晚必做：核实中信二面确认+工行回执，落定12/3
- 取舍并订票
-DESCRIPTION:两项昨天到期硬截止均无回执\, 今天必须核实：
- ① 12/1 18:00 前是否点过中信金融资产二面确认 t.zhaopin.co
- m/07jymd?t=mx46gkp6（或回短信）；② 工行12/3回执是否补交 
- v.wjx.cn/vm/rXXE8ZP.aspx。两项决定明天12/3去北京还是上海。
- 落定取舍后订票/订酒店：选工行→今晚进京衔接12/4建
- 信；选中信→明早进京并给工行发弃考说明。下午15:00
- 大丰澳门笔试（多半已放弃）。
+UID:dday-verify-20261203@workbuddy
+DTSTAMP:20261203T210600Z
+DTSTART:20261203T000000Z
+DTEND:20261203T003000Z
+SUMMARY:今天 D-Day：核实中信确认+工行回执，二选一订票（
+ 12/3）
+DESCRIPTION:跨城冲突今天开场：中信金融资产北京二面13:00 
+ vs 工行上海面试12:30，一南一北必须二选一。起床第一
+ 件事核实：① 12/1 18:00前是否点过中信二面确认 t.zhaopin.
+ com/07jymd?t=mx46gkp6（或回短信）；② 工行回执是否补交 v.
+ wjx.cn/vm/rXXE8ZP.aspx。若都办了→按取舍二选一：选工行→
+ 面完今晚订17:30后进京票衔接12/4建信；选中信→当天已
+ 在京，给工行发弃考说明 recruit@sh.icbc.com.cn。若中信没
+ 点确认→只好走工行线（立刻补回执）；若工行没补→
+ 只好走中信线（确认已点则去北京）。倾向中信二面（
+ 已过一面含金量高、行程顺、招行offer托底）。明天12/4
+ 建信北京14:10面试。
 BEGIN:VALARM
-TRIGGER:-PT2H
+TRIGGER:-PT0M
 ACTION:DISPLAY
-DESCRIPTION:今晚核实：中信二面确认/工行回执是否已办\, 
- 并订12/3行程
+DESCRIPTION:今天D-Day：核实两项确认+二选一+订票（12/3 12:30/
+ 13:00 开场）
 END:VALARM
 END:VEVENT
 END:VCALENDAR
