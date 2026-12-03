@@ -7,25 +7,7 @@ METHOD:PUBLISH
 
 
 
-BEGIN:VEVENT
-UID:icbcsh-mianshi-20261203@workbuddy
-DTSTAMP:20261119T034300Z
-DTSTART:20261203T043000Z
-DTEND:20261203T073000Z
-SUMMARY:工商银行上海分行 线下面试（12/3 周四 12:30 签到\,
-  预留 3 小时）
-DESCRIPTION:已过笔试入围【金融通才】岗。徐汇区漕宝路10
- 0号 工银研修中心（上海）。带身份证原件。签到后至少
- 预留3小时面试候场。迟到半小时以上无法安排本场。改
- 期须邮件 recruit@sh.icbc.com.cn 说明（可改 11/25-12/8 工作日
- ）。
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:明天 12:30 工行上海面试（漕宝路100号\, 预留3小
- 时）
-END:VALARM
-END:VEVENT
+
 BEGIN:VEVENT
 UID:jianxin-mianshi-20261204@workbuddy
 DTSTAMP:20261128T000000Z
@@ -43,56 +25,6 @@ BEGIN:VALARM
 TRIGGER:-PT1140M
 ACTION:DISPLAY
 DESCRIPTION:明晚出发进京\, 后天14:10建信基金面试(北京)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:citicfa-ermian-20261203@workbuddy
-DTSTAMP:20261201T061300Z
-DTSTART:20261203T050000Z
-DTEND:20261203T070000Z
-SUMMARY:中信金融资产 二面（12/3 周四 13:00签到\, 北京西城
- 金融大街8号）
-DESCRIPTION:第二轮面试\, 现场面试。北京市西城区金融大街
- 8号 中国中信金融资产管理股份有限公司西门（与11/18一
- 面同地点）。带身份证原件\, 签到后统一引导进候考区
- 。前情：10/25笔试→11/18一面已过。⚠️ 与工行上海12:30
- 撞车\, 二选一。携带学历认证电子证照+正装。
-BEGIN:VALARM
-TRIGGER:-PT2H
-ACTION:DISPLAY
-DESCRIPTION:中信二面13:00（北京金融大街8号西门\, 带身份证
- +正装）
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:明天13:00中信金融资产二面（北京现场\, 与工行
- 撞车需定取舍）
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dday-verify-20261203@workbuddy
-DTSTAMP:20261203T210600Z
-DTSTART:20261203T000000Z
-DTEND:20261203T003000Z
-SUMMARY:今天 D-Day：核实中信确认+工行回执，二选一订票（
- 12/3）
-DESCRIPTION:跨城冲突今天开场：中信金融资产北京二面13:00 
- vs 工行上海面试12:30，一南一北必须二选一。起床第一
- 件事核实：① 12/1 18:00前是否点过中信二面确认 t.zhaopin.
- com/07jymd?t=mx46gkp6（或回短信）；② 工行回执是否补交 v.
- wjx.cn/vm/rXXE8ZP.aspx。若都办了→按取舍二选一：选工行→
- 面完今晚订17:30后进京票衔接12/4建信；选中信→当天已
- 在京，给工行发弃考说明 recruit@sh.icbc.com.cn。若中信没
- 点确认→只好走工行线（立刻补回执）；若工行没补→
- 只好走中信线（确认已点则去北京）。倾向中信二面（
- 已过一面含金量高、行程顺、招行offer托底）。明天12/4
- 建信北京14:10面试。
-BEGIN:VALARM
-TRIGGER:-PT0M
-ACTION:DISPLAY
-DESCRIPTION:今天D-Day：核实两项确认+二选一+订票（12/3 12:30/
- 13:00 开场）
 END:VALARM
 END:VEVENT
 END:VCALENDAR
