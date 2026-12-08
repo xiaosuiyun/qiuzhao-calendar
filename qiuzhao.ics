@@ -30,4 +30,61 @@ DESCRIPTION:15分钟后信银理财面试开始\, 立即进腾讯会议431-
  555-254
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:shrcb-offer-confirm-20261209@workbuddy
+DTSTAMP:20261209T000000Z
+DTSTART:20261209T150000Z
+DTEND:20261209T160000Z
+SUMMARY:🔴上海农商 OFFER 确认问卷 24:00 硬截止（今天必填
+ ）
+DESCRIPTION:上海农商银行 OFFER 确认反馈问卷\, 务必 12/9(今
+ 天)晚24:00前完成 https://v.wjx.cn/vm/hk9bY2M.aspx \, 逾期视为放
+ 弃 OFFER。二选一: 参加 12/14 15:00 现场签约会\, 或选「直
+ 接签署就业协议」走邮件流程。拟录用岗位: 浦东分行业
+ 务储备生(科创金融方向)\, 签约金额 13000元/月。已取得
+ 三方协议的同学请带三方\, 海外院校(你)由我行提供统一
+ 两方协议。疑问发 zhaopin@shrcb.com。这是秋招第二个 OFFER(
+ 第一个是招行)\, 注意与招行的取舍(违约+三方改派)。
+BEGIN:VALARM
+TRIGGER:-PT180M
+ACTION:DISPLAY
+DESCRIPTION:距上海农商OFFER确认截止还有3小时(21:00)\, 今天24
+ :00前务必填问卷
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:30分钟后上海农商OFFER确认问卷截止\, 未填=放弃O
+ FFER
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shrcb-signing-20261214@workbuddy
+DTSTAMP:20261209T000000Z
+DTSTART:20261214T070000Z
+DTEND:20261214T080000Z
+SUMMARY:上海农商 OFFER 现场签约会（12/14 15:00 外滩SOHO）
+LOCATION:上海市黄浦区中山东二路70号外滩SOHO B栋1702会议室
+DESCRIPTION:上海农商银行 2027 校招现场签约会\, 12/14(下周一
+ )下午15:00\, 请提前10分钟到场签到。地点: 上海市黄浦区
+ 中山东二路70号外滩SOHO B栋1702会议室(与11/14终面同一地
+ 点)。现场统一介绍录用岗位概况/薪资福利/职业发展/签
+ 约流程。你为海外院校(JHU)\, 我行提供统一两方签约协议
+ ; 若已取得三方协议请一并带来。违约需提前一个月通知
+ \, 违约金=签约金额(13000元); 背调或体检不合格我行有权
+ 解除协议。前提: 12/9 24:00 前已填确认问卷。无法到场可
+ 选「直接签署就业协议」走邮件流程。
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天15:00上海农商现场签约会\, 备好证件与签约
+ 材料
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT120M
+ACTION:DISPLAY
+DESCRIPTION:距上海农商签约会还有2小时(13:00)\, 提前10分钟
+ 到外滩SOHO B栋1702
+END:VALARM
+END:VEVENT
 END:VCALENDAR
