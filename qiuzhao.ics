@@ -5,25 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:秋招笔面安排
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:xinyin-confirm-20261207@workbuddy
-DTSTAMP:20261205T000000Z
-DTSTART:20261207T080000Z
-DTEND:20261207T083000Z
-SUMMARY:信银理财「青萍计划」投资交易岗 面试「确认参加
- 」截止（12/7 16:00）
-DESCRIPTION:12/4 15:40 通知：投资交易岗视频面试。须在 12/7 1
- 6:00 前点邮件底部「确认参加」，不确认＝丢 12/9 面试资
- 格。今天 12/7 就是截止日，上午务必点掉，别拖到下午 1
- 6:00。面试 12/9 周三 14:30-15:30 无领导小组线上，腾讯会议
-  431-555-254。
-BEGIN:VALARM
-TRIGGER:-PT7H
-ACTION:DISPLAY
-DESCRIPTION:今天16:00信银理财面试确认截止，现在就点「确
- 认参加」
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:xinyin-mianshi-20261209@workbuddy
 DTSTAMP:20261205T000000Z
 DTSTART:20261209T063000Z
@@ -35,12 +16,12 @@ DESCRIPTION:无领导小组线上面试。腾讯会议 https://meeting.tenc
  线等候室\, 电脑端+耳机\, 开摄像头麦克风\, 昵称改「姓
  名」。投资交易岗偏资管/固收/交易执行\, 复用申能授信
  /华安因子/ACCA 财务底子 + 11/17 无领导框架。严格保密案
- 例题目。12/7 16:00 前须已点「确认参加」。
+ 例题目。12/7 16:00 确认截止已过\, 务必核实是否已点「确
+ 认参加」\, 未点立即联系 HR 补救。
 BEGIN:VALARM
 TRIGGER:-PT120M
 ACTION:DISPLAY
-DESCRIPTION:2小时后12:30信银理财投资交易岗面试\, 14:15上线
- 等候室
+DESCRIPTION:距面试还有2小时(现在12:30)\, 14:15上线等候室
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT15M
@@ -50,4 +31,3 @@ DESCRIPTION:15分钟后信银理财面试开始\, 立即进腾讯会议431-
 END:VALARM
 END:VEVENT
 END:VCALENDAR
-
