@@ -5,32 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:秋招笔面安排
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:xinyin-mianshi-20261209@workbuddy
-DTSTAMP:20261205T000000Z
-DTSTART:20261209T063000Z
-DTEND:20261209T073000Z
-SUMMARY:信银理财 投资交易岗 视频面试（12/9 14:30 无领导线
- 上）
-DESCRIPTION:无领导小组线上面试。腾讯会议 https://meeting.tenc
- ent.com/dm/wMERh0pt5w5Z (会议ID 431-555-254)。14:15 提前15分钟上
- 线等候室\, 电脑端+耳机\, 开摄像头麦克风\, 昵称改「姓
- 名」。投资交易岗偏资管/固收/交易执行\, 复用申能授信
- /华安因子/ACCA 财务底子 + 11/17 无领导框架。严格保密案
- 例题目。12/7 16:00 确认截止已过\, 务必核实是否已点「确
- 认参加」\, 未点立即联系 HR 补救。
-BEGIN:VALARM
-TRIGGER:-PT120M
-ACTION:DISPLAY
-DESCRIPTION:距面试还有2小时(现在12:30)\, 14:15上线等候室
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:15分钟后信银理财面试开始\, 立即进腾讯会议431-
- 555-254
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:shrcb-offer-confirm-20261209@workbuddy
 DTSTAMP:20261209T000000Z
 DTSTART:20261209T150000Z
