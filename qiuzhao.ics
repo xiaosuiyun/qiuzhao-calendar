@@ -6,7 +6,7 @@ X-WR-CALNAME:秋招笔面安排
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:shrcb-signing-20261214@workbuddy
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART:20261214T070000Z
 DTEND:20261214T080000Z
 SUMMARY:上海农商 OFFER 现场签约会（12/14 15:00 外滩SOHO）
@@ -18,14 +18,15 @@ DESCRIPTION:上海农商银行 2027 校招现场签约会\, 12/14(周一)15
  违约需提前一个月通知\, 违约金=签约金额(13000元); 背调
  或体检不合格我行有权解除协议。前提: 12/9 24:00 问卷已
  提交且选择「参加签约会」; 若选「直接签署就业协议」
- 则改走邮件流程。12/11早间: 请核实12/9 24:00问卷提交结果
- \, 未交立即补交并邮件 zhaopin@shrcb.com 请求保留资格(距签
- 约会仅3天)。
+ 则改走邮件流程。12/13晚间: 请核实12/9 24:00问卷提交结果
+ (已过截止第4天)\, 未交立即补交并邮件 zhaopin@shrcb.com 请
+ 求保留资格(距签约会仅1天); 明天出席签约会=实质选定
+ 农商\, 违约金+三方改派取舍见汇总。
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:明天15:00上海农商现场签约会\, 备好证件与签约
- 材料
+DESCRIPTION:明天15:00上海农商现场签约会\, 备好两方/三方协
+ 议与身份材料
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT120M
@@ -35,20 +36,22 @@ DESCRIPTION:距上海农商签约会还有2小时(13:00)\, 提前10分钟
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:meituan-exam-20261211@workbuddy
-DTSTAMP:20261211T000000Z
-DTSTART:20261211T120000Z
-DTEND:20261211T130000Z
-SUMMARY:美团综合能力测试（今晚做掉，12/13前有效）
+UID:meituan-exam-lastday-20261213@workbuddy
+DTSTAMP:20261213T000000Z
+DTSTART:20261213T143000Z
+DTEND:20261213T153000Z
+SUMMARY:美团综合能力测试（今晚最后机会，12/13前有效）
 LOCATION:线上 · 牛客网
 DESCRIPTION:美团 综合能力测试\, 60分钟\, 无编程题。链接: h
- ttps://hr.nowcoder.com/v1/s/twsS8aDY# 。12/13前有效\, 建议今晚(12/
- 11周五)做掉\, 别拖到周日与12/14签约会准备挤在一起。
+ ttps://hr.nowcoder.com/v1/s/twsS8aDY# 。12/13前有效\, 今晚(周日)
+ 是最后一天(剩约1h48m\, 按24:00计)。现在就进系统确认是
+ 否仍可作答\, 能做立刻做(60分钟)\, 做完回填; 已过窗口
+ 则记录作废。
 BEGIN:VALARM
-TRIGGER:-PT30M
+TRIGGER:-PT15M
 ACTION:DISPLAY
-DESCRIPTION:30分钟后开始美团笔试\, 备好电脑与安静环境(60
- 分钟无编程题)
+DESCRIPTION:15分钟后开始做美团笔试\, 60分钟无编程题\, 这
+ 是12/13前最后机会
 END:VALARM
 END:VEVENT
 END:VCALENDAR
