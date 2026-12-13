@@ -6,52 +6,34 @@ X-WR-CALNAME:秋招笔面安排
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:shrcb-signing-20261214@workbuddy
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261214T070000Z
 DTEND:20261214T080000Z
-SUMMARY:上海农商 OFFER 现场签约会（12/14 15:00 外滩SOHO）
+SUMMARY:上海农商 OFFER 现场签约会（今天12/14 15:00 外滩SOHO
+ ）
 LOCATION:上海市黄浦区中山东二路70号外滩SOHO B栋1702会议室
-DESCRIPTION:上海农商银行 2027 校招现场签约会\, 12/14(周一)15
- :00\, 请提前10分钟到场签到。地点: 上海市黄浦区中山东
- 二路70号外滩SOHO B栋1702会议室。你为海外院校(JHU)\, 我行
- 提供统一两方签约协议; 若已取得三方协议请一并带来。
- 违约需提前一个月通知\, 违约金=签约金额(13000元); 背调
- 或体检不合格我行有权解除协议。前提: 12/9 24:00 问卷已
- 提交且选择「参加签约会」; 若选「直接签署就业协议」
- 则改走邮件流程。12/13晚间: 请核实12/9 24:00问卷提交结果
- (已过截止第4天)\, 未交立即补交并邮件 zhaopin@shrcb.com 请
- 求保留资格(距签约会仅1天); 明天出席签约会=实质选定
- 农商\, 违约金+三方改派取舍见汇总。
+DESCRIPTION:上海农商银行 2027 校招现场签约会\, 今天12/14(周
+ 一)15:00\, 请提前10分钟(14:50前)到场签到。地点: 上海市黄
+ 浦区中山东二路70号外滩SOHO B栋1702会议室。你为海外院
+ 校(JHU)\, 我行提供统一两方签约协议; 若已取得三方协议
+ 请一并带来。违约需提前一个月通知\, 违约金=签约金额(
+ 13000元); 背调或体检不合格我行有权解除协议。前提: 12/9
+  24:00 问卷选了「参加签约会」(已过截止第5天)。12/14早
+ 间: 出门前务必核实问卷已交且选项正确\, 未交立即补交
+ 并邮件 zhaopin@shrcb.com 请求保留资格; 今天出席=实质选定
+ 农商\, 违约金+三方改派取舍见汇总「待你决策」第1条。
+ 带两方/三方协议与身份材料。
 BEGIN:VALARM
-TRIGGER:-P1D
+TRIGGER:-PT3H
 ACTION:DISPLAY
-DESCRIPTION:明天15:00上海农商现场签约会\, 备好两方/三方协
- 议与身份材料
+DESCRIPTION:距上海农商签约会还有3小时(12:00)\, 核实问卷已
+ 交+备好两方/三方协议与身份材料
 END:VALARM
 BEGIN:VALARM
-TRIGGER:-PT120M
+TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:距上海农商签约会还有2小时(13:00)\, 提前10分钟
- 到外滩SOHO B栋1702
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:meituan-exam-lastday-20261213@workbuddy
-DTSTAMP:20261213T000000Z
-DTSTART:20261213T143000Z
-DTEND:20261213T153000Z
-SUMMARY:美团综合能力测试（今晚最后机会，12/13前有效）
-LOCATION:线上 · 牛客网
-DESCRIPTION:美团 综合能力测试\, 60分钟\, 无编程题。链接: h
- ttps://hr.nowcoder.com/v1/s/twsS8aDY# 。12/13前有效\, 今晚(周日)
- 是最后一天(剩约1h48m\, 按24:00计)。现在就进系统确认是
- 否仍可作答\, 能做立刻做(60分钟)\, 做完回填; 已过窗口
- 则记录作废。
-BEGIN:VALARM
-TRIGGER:-PT15M
-ACTION:DISPLAY
-DESCRIPTION:15分钟后开始做美团笔试\, 60分钟无编程题\, 这
- 是12/13前最后机会
+DESCRIPTION:30分钟后(14:30)赴上海农商签约会\, 14:50前到外滩S
+ OHO B栋1702签到
 END:VALARM
 END:VEVENT
 END:VCALENDAR
