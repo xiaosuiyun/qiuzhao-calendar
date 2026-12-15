@@ -6,10 +6,10 @@ X-WR-CALNAME:秋招笔面安排
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ccb-sh-health-booking-20261216@workbuddy
-DTSTAMP:20261214T100000Z
+DTSTAMP:20261215T160000Z
 DTSTART:20261216T013000Z
 DTEND:20261216T020000Z
-SUMMARY:🔴 建行上海 差额体检预约截止（今天10:00，逾期=
+SUMMARY:🔴 建行上海 差额体检预约截止（今天 10:00，逾期=
  放弃资格）
 LOCATION:在线预约 https://ccb.mianshiyun.cn/
 DESCRIPTION:建设银行上海市分行 2027 校招 客户经理岗 差额
@@ -24,10 +24,10 @@ DESCRIPTION:建设银行上海市分行 2027 校招 客户经理岗 差额
  综合定人\, 未录用不再另行通知\, 可能岗位调剂。预约
  安排 ccb2026xyzp@163.com / 13113420007。
 BEGIN:VALARM
-TRIGGER:-PT12H
+TRIGGER:-PT4H
 ACTION:DISPLAY
-DESCRIPTION:明天10:00 建行体检预约截止\, 今晚务必约好（ccb
- .mianshiyun.cn\, 报名序号+身份证后六位）
+DESCRIPTION:今天10:00 建行体检预约截止\, 起床立刻约（ccb.mi
+ anshiyun.cn\, 报名序号+身份证后六位）\, 逾期=放弃资格
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT2H
@@ -38,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ccb-sh-health-check-20261217@workbuddy
-DTSTAMP:20261214T100000Z
+DTSTAMP:20261215T160000Z
 DTSTART:20261216T233000Z
 DTEND:20261217T010000Z
 SUMMARY:🟢 建行上海 差额体检窗口开启（12/17-12/23，按预
@@ -74,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newchinalife-test-20261229@workbuddy
-DTSTAMP:20261214T100000Z
+DTSTAMP:20261215T160000Z
 DTSTART:20261229T071300Z
 DTEND:20261229T081300Z
 SUMMARY:🔴 新华保险 全国统一笔试 截止（16:13，考前留足1
@@ -103,6 +103,67 @@ TRIGGER:-PT2H
 ACTION:DISPLAY
 DESCRIPTION:2小时后 新华保险测评截止\, 立即登录 bsurl.cn/v2/
  I7Cqc8gX （通行证 11260770845014）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ccbfund-test-20261223@workbuddy
+DTSTAMP:20261215T160000Z
+DTSTART:20261222T153000Z
+DTEND:20261222T160000Z
+SUMMARY:🔴 建信基金 在线测评 截止（12/23 00:00 失效，即 12
+ /22 24:00 前）
+LOCATION:在线测评 https://bsurl.cn/v2/pTdwtyqt
+DESCRIPTION:建信基金 2027 校招（客户经理岗流程推进）在线
+ 测评\, 12/15 21:12 通知。窗口 12/15 21:06 生效 - 12/23 00:00 失
+ 效（即 12/22 24:00 前完成）\, 本事件为截止提醒。入口 htt
+ ps://bsurl.cn/v2/pTdwtyqt （备用 https://ccbfund.ceping.com/pc?aId=pcQy
+ 7Le0/G8dQUbwEsSzlg== ）\, 通行证 14269724427239\, 登录邮箱 yumengj
+ iang2026@163.com。Chrome 100+（或 QQ/360 极速）\, 需摄像头+麦
+ 克风+稳定网络（≥10Mbps）\, 作答关闭其他网页与微信/QQ\
+ , 断网/误关页面可重登续答\, 考前先到 https://assistant.cepi
+ ng.com 测设备。避免速度过快或多次中断（判无效）。客
+ 服 400-650-6886。窗口跨 12/17-12/23 建行体检周\, 建议 12/16-12
+ /17 先做掉。
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天24:00 建信基金在线测评失效\, 没做明天白天
+ 必须做完（通行证 14269724427239）
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:2小时后 建信基金在线测评失效\, 立即登录 bsurl.
+ cn/v2/pTdwtyqt （通行证 14269724427239）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cmb-tripartite-health-20261231@workbuddy
+DTSTAMP:20261215T160000Z
+DTSTART:20261231T153000Z
+DTEND:20261231T160000Z
+SUMMARY:🔴 招行上海分行 三方协议问卷+体检 截止（12/31 
+ 前完成）
+LOCATION:问卷 https://www.wjx.top/vm/Qse1Pgu.aspx#
+DESCRIPTION:招商银行上海分行 2027 秋招（综合培养生·基础
+ 业务方向）三方提交及体检通知\, 12/15 19:14。已成功订立
+ 录用通知书\, 请于 12/31 前完成: ① 回复三方协议提交问
+ 卷 https://www.wjx.top/vm/Qse1Pgu.aspx# ; ② 打开网盘 https://pan.ba
+ idu.com/s/1M_EsB2E2vuOtfOcG2bDpnQ 提取码 6ZYt \, 按要求完成体检
+ 。联系: 上海分行人力资源部 career_cmbsh@126.com。建议本周
+ 先看网盘体检要求并预约体检；三方协议问卷提交=正式
+ 签约动作\, 填前先确认三条 offer 线取舍。
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天 招行三方协议问卷+体检截止（12/31 24:00）\,
+  没做完赶紧做（问卷 wjx.top/vm/Qse1Pgu.aspx#）
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:2小时后 招行三方协议问卷+体检截止\, 立即处理
+ （问卷 https://www.wjx.top/vm/Qse1Pgu.aspx#）
 END:VALARM
 END:VEVENT
 END:VCALENDAR
