@@ -163,4 +163,63 @@ DESCRIPTION:2小时后 怡安在线测评48h截止\, 立即登录 maptqcn.c
  om (ID ncn-ni8-bgw-c8q) 一次性做完
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:ccbfund-ermian-confirm-20261218@workbuddy
+DTSTAMP:20261216T160000Z
+DTSTART:20261218T010000Z
+DTEND:20261218T010500Z
+SUMMARY:🔴🔴 建信基金 二面(终面) 确认参加+材料 截止（1
+ 2/18 09:00）
+LOCATION:邮件 zhaopin@ccbfund.cn
+DESCRIPTION:建信基金客户经理岗二面(终面)准备通知\, 12/16 1
+ 5:52 邮件(已过12/4一面)。硬截止①12/18周五09:00前: 邮件 zh
+ aopin@ccbfund.cn \, 标题 '姓名+应聘岗位+确认参加终面' 反馈
+ 确认参加; 同时提交 求职申请表(命名 求职申请表-姓名-
+ 面试岗位) + 个人登记照(高清白底原图附件)。终面形式=
+ 课题展示汇报 5-8分钟\, 原则上现场参加\, 时间12月下旬-2
+ 027年1月上旬待通知。未按时/质量不达标=放弃终面资格
+ 。
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天09:00 建信基金终面确认截止\, 备齐求职申请
+ 表+白底登记照\, 邮件确认参加
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:2小时后09:00 建信基金终面确认截止\, 立即发确
+ 认邮件+申请表+登记照
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ccbfund-ermian-keti-20261223@workbuddy
+DTSTAMP:20261216T160000Z
+DTSTART:20261223T010000Z
+DTEND:20261223T010500Z
+SUMMARY:🔴🔴 建信基金 二面(终面) 课题汇报PDF+测评 截止
+ （12/23 09:00）
+LOCATION:邮件 zhaopin@ccbfund.cn
+DESCRIPTION:建信基金客户经理岗二面(终面)材料硬截止④/⑤
+ : 12/23周三09:00前。课题展示汇报PDF(命名 课题展示汇报-
+ 姓名-面试岗位): 命题 '从一个细分角度谈如何做好客户
+ 经理岗' (参考 机构直销/线上渠道/合规满足客户需求)\, 
+ 用附件PPT模板\, 关键字号≥24/辅助≥18\, 删模板解释文字
+ \, 生僻名词加汉语备注\, 汇报5-8分钟。同时完成在线测
+ 评(此前12/15邀请\, 窗口至12/23 00:00失效\, 按12/22 24:00前做
+ 完更保险 \; bsurl.cn/v2/pTdwtyqt 通行证14269724427239)。未按时/
+ 质量不达标=放弃终面资格。
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:后天09:00 建信基金课题汇报PDF+在线测评截止\, 
+ 跨体检周\, 今明起稿
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT3H
+ACTION:DISPLAY
+DESCRIPTION:3小时后09:00 建信基金课题汇报PDF+测评截止\, 立
+ 即提交
+END:VALARM
+END:VEVENT
 END:VCALENDAR
