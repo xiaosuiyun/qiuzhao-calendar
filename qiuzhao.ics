@@ -5,38 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:秋招笔面安排
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ccb-sh-health-booking-20261216@workbuddy
-DTSTAMP:20261215T160000Z
-DTSTART:20261216T013000Z
-DTEND:20261216T020000Z
-SUMMARY:🔴 建行上海 差额体检预约截止（今天 10:00，逾期=
- 放弃资格）
-LOCATION:在线预约 https://ccb.mianshiyun.cn/
-DESCRIPTION:建设银行上海市分行 2027 校招 客户经理岗 差额
- 体检预约。预约窗口 12/14 17:00 - 12/16 10:00\, 逾期未预约=
- 视为放弃体检资格。入口 https://ccb.mianshiyun.cn/ ; 账号=报
- 名序号\, 密码=身份证后六位。体检 12/17-12/23（周日12/20
- 除外）\, 唯一指定医院 上海市东方医院陆家嘴总院 B1楼
- 体检部（浦东即墨路150号）\, 上午7:30-9:00 空腹到场（9点
- 后部分项目做不了）。携带: 身份证原件、一寸免冠证件
- 照1张、黑色水笔、有手术史者带出院小结+病理报告。注
- 意: 差额体检≠录用\, 最终按笔试+面试成绩与体检结果
- 综合定人\, 未录用不再另行通知\, 可能岗位调剂。预约
- 安排 ccb2026xyzp@163.com / 13113420007。
-BEGIN:VALARM
-TRIGGER:-PT4H
-ACTION:DISPLAY
-DESCRIPTION:今天10:00 建行体检预约截止\, 起床立刻约（ccb.mi
- anshiyun.cn\, 报名序号+身份证后六位）\, 逾期=放弃资格
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT2H
-ACTION:DISPLAY
-DESCRIPTION:2小时后（10:00）建行体检预约截止\, 还没约立刻
- 去约\, 逾期=放弃资格
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ccb-sh-health-check-20261217@workbuddy
 DTSTAMP:20261215T160000Z
 DTSTART:20261216T233000Z
@@ -164,6 +132,35 @@ TRIGGER:-PT2H
 ACTION:DISPLAY
 DESCRIPTION:2小时后 招行三方协议问卷+体检截止\, 立即处理
  （问卷 https://www.wjx.top/vm/Qse1Pgu.aspx#）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aon-online-test-20261218@workbuddy
+DTSTAMP:20261216T040600Z
+DTSTART:20261218T024100Z
+DTEND:20261218T024600Z
+SUMMARY:🔴 怡安(Aon) 在线测评 截止（48小时内，约12/18 10:41
+ 前）
+LOCATION:在线测评 https://www.maptqcn.com
+DESCRIPTION:怡安(Aon)人力资本咨询 2027 校招在线测评\, 12/16 1
+ 0:41 邀请。已过简历筛选进入在线测试环节。收到后48小
+ 时内完成\, 约12/18 10:41失效(本事件为截止提醒)。约36分
+ 钟: 职业行为问卷18min+逻辑推理9min+数字推理9min\, 一次性
+ 完成不可中途退出(退出锁死)。入口 https://www.maptqcn.com ; 
+ 登录ID ncn-ni8-bgw-c8q。仅电脑端(不支持手机/Pad)\, 火狐/Chro
+ me+稳定网络\, 备纸笔+计算器。技术支持 cut-e.china.info@aon.
+ com.cn。建议12/16下午做掉\, 避开12/17-12/23建行体检周。
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天约10:41 怡安在线测评48h截止\, 没做今天必须
+ 清掉(maptqcn.com\, ID ncn-ni8-bgw-c8q)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:2小时后 怡安在线测评48h截止\, 立即登录 maptqcn.c
+ om (ID ncn-ni8-bgw-c8q) 一次性做完
 END:VALARM
 END:VEVENT
 END:VCALENDAR
