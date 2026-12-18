@@ -135,64 +135,6 @@ DESCRIPTION:2小时后 招行三方协议问卷+体检截止\, 立即处理
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:aon-online-test-20261218@workbuddy
-DTSTAMP:20261216T040600Z
-DTSTART:20261218T024100Z
-DTEND:20261218T024600Z
-SUMMARY:🔴 怡安(Aon) 在线测评 截止（48小时内，约12/18 10:41
- 前）
-LOCATION:在线测评 https://www.maptqcn.com
-DESCRIPTION:怡安(Aon)人力资本咨询 2027 校招在线测评\, 12/16 1
- 0:41 邀请。已过简历筛选进入在线测试环节。收到后48小
- 时内完成\, 约12/18 10:41失效(本事件为截止提醒)。约36分
- 钟: 职业行为问卷18min+逻辑推理9min+数字推理9min\, 一次性
- 完成不可中途退出(退出锁死)。入口 https://www.maptqcn.com ; 
- 登录ID ncn-ni8-bgw-c8q。仅电脑端(不支持手机/Pad)\, 火狐/Chro
- me+稳定网络\, 备纸笔+计算器。技术支持 cut-e.china.info@aon.
- com.cn。建议12/16下午做掉\, 避开12/17-12/23建行体检周。
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:明天约10:41 怡安在线测评48h截止\, 没做今天必须
- 清掉(maptqcn.com\, ID ncn-ni8-bgw-c8q)
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT2H
-ACTION:DISPLAY
-DESCRIPTION:2小时后 怡安在线测评48h截止\, 立即登录 maptqcn.c
- om (ID ncn-ni8-bgw-c8q) 一次性做完
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ccbfund-ermian-confirm-20261218@workbuddy
-DTSTAMP:20261216T160000Z
-DTSTART:20261218T010000Z
-DTEND:20261218T010500Z
-SUMMARY:🔴🔴 建信基金 二面(终面) 确认参加+材料 截止（1
- 2/18 09:00）
-LOCATION:邮件 zhaopin@ccbfund.cn
-DESCRIPTION:建信基金客户经理岗二面(终面)准备通知\, 12/16 1
- 5:52 邮件(已过12/4一面)。硬截止①12/18周五09:00前: 邮件 zh
- aopin@ccbfund.cn \, 标题 '姓名+应聘岗位+确认参加终面' 反馈
- 确认参加; 同时提交 求职申请表(命名 求职申请表-姓名-
- 面试岗位) + 个人登记照(高清白底原图附件)。终面形式=
- 课题展示汇报 5-8分钟\, 原则上现场参加\, 时间12月下旬-2
- 027年1月上旬待通知。未按时/质量不达标=放弃终面资格
- 。
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:明天09:00 建信基金终面确认截止\, 备齐求职申请
- 表+白底登记照\, 邮件确认参加
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT2H
-ACTION:DISPLAY
-DESCRIPTION:2小时后09:00 建信基金终面确认截止\, 立即发确
- 认邮件+申请表+登记照
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ccbfund-ermian-keti-20261223@workbuddy
 DTSTAMP:20261216T160000Z
 DTSTART:20261223T010000Z
@@ -220,6 +162,23 @@ TRIGGER:-PT3H
 ACTION:DISPLAY
 DESCRIPTION:3小时后09:00 建信基金课题汇报PDF+测评截止\, 立
  即提交
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:recover-overdue-20261218@workbuddy
+DTSTAMP:20261218T044200Z
+DTSTART:20261218T060000Z
+DTEND:20261218T063000Z
+SUMMARY:🔴🔴 立即补救：建信基金09:00材料 + 怡安10:41测评
+ （均已过截止）
+DESCRIPTION:建信：立即邮件zhaopin@ccbfund.cn确认参加终面+求
+ 职申请表+白底登记照\n请求保留资格。怡安：立即登录ma
+ ptqcn.com（ID ncn-ni8-bgw-c8q）尝试\n关闭则邮件cut-e.china.info@a
+ on.com.cn请求重开。另核实建行体检预约。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:立即处理两项过期截止
+TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 END:VCALENDAR
