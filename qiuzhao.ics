@@ -164,21 +164,4 @@ DESCRIPTION:3小时后09:00 建信基金课题汇报PDF+测评截止\, 立
  即提交
 END:VALARM
 END:VEVENT
-BEGIN:VEVENT
-UID:recover-overdue-20261218@workbuddy
-DTSTAMP:20261218T044200Z
-DTSTART:20261218T060000Z
-DTEND:20261218T063000Z
-SUMMARY:🔴🔴 立即补救：建信基金09:00材料 + 怡安10:41测评
- （均已过截止）
-DESCRIPTION:建信：立即邮件zhaopin@ccbfund.cn确认参加终面+求
- 职申请表+白底登记照\n请求保留资格。怡安：立即登录ma
- ptqcn.com（ID ncn-ni8-bgw-c8q）尝试\n关闭则邮件cut-e.china.info@a
- on.com.cn请求重开。另核实建行体检预约。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:立即处理两项过期截止
-TRIGGER:-PT0M
-END:VALARM
-END:VEVENT
 END:VCALENDAR
