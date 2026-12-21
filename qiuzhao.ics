@@ -5,42 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:秋招笔面安排
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:ccb-sh-health-check-20261217@workbuddy
-DTSTAMP:20261215T160000Z
-DTSTART:20261216T233000Z
-DTEND:20261217T010000Z
-SUMMARY:🟢 建行上海 差额体检窗口开启（12/17-12/23，按预
- 约日期赴检）
-LOCATION:上海市东方医院陆家嘴总院 B1楼体检部（浦东新区
- 即墨路150号）
-DESCRIPTION:建行上海市分行 客户经理岗 差额体检。窗口 12/
- 17-12/23（周日12/20 医院不检）\, 按你在 ccb.mianshiyun.cn 预
- 约的日期前往\, 上午7:30-9:00 到达（部分项目须9点前空腹
- 完成）。地点: 浦东即墨路150号 B1楼体检部\, A楼门诊入
- 口进\, 电梯/楼梯下B1。交通: 82/607/792/798 东方医院站\, 地
- 铁14号线浦东南路站。携带: 身份证原件、一寸免冠证件
- 照1张、黑色水笔、手术史者出院小结+病理报告。前一晚
- 20:00后禁食、22:00后禁水\, 不熬夜不饮酒\, 不吃产气食物\
- , 不戴隐形眼镜（自带框架镜）\, 不穿连衣裙/连裤袜/钢
- 圈内衣、不戴金属饰品。当天结束务必把信息表与导检
- 单交回医院（带回=无结果=视为放弃）。费用我行承担\, 
- 报告由我行统一领取。
-BEGIN:VALARM
-TRIGGER:-PT12H
-ACTION:DISPLAY
-DESCRIPTION:明天上午 建行体检（7:30-9:00 空腹\, 东方医院陆
- 家嘴总院 B1楼）\, 今晚20:00后禁食、22:00后禁水\, 备身份
- 证+一寸照+黑笔
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT1H
-ACTION:DISPLAY
-DESCRIPTION:1小时后出发去建行体检（东方医院陆家嘴总院 B
- 1楼\, 即墨路150号）\, 空腹\, 带身份证原件+一寸照+黑色
- 水笔
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:newchinalife-test-20261229@workbuddy
 DTSTAMP:20261215T160000Z
 DTSTART:20261229T071300Z
@@ -49,17 +13,17 @@ SUMMARY:🔴 新华保险 全国统一笔试 截止（16:13，考前留足1
  .5-2小时）
 LOCATION:在线测评 https://bsurl.cn/v2/I7Cqc8gX
 DESCRIPTION:新华保险（新华人寿）2027 届校招 全国统一笔试
- （在线测评）\, 窗口 12/14 16:13 - 12/29 16:13\, 本事件为截止
- 提醒。整体耗时 1.5-2 小时\, 按序作答、不可返回\, 部分
- 题目有单题限时。入口 https://bsurl.cn/v2/I7Cqc8gX （备用 http
- s://newchinalife.ceping.com/pc?aId=oA8K0lHUSNACmheVjetIUQ== ）\, 通行
- 证 11260770845014\, 登录邮箱 yumengjiang2026@163.com（必须同一
- 邮箱）。必须电脑端（不支持手机/Pad）\, Chrome86+\, 摄像
- 头\, 手持身份证原件拍照存档\, 考前先到 https://assistant.c
- eping.com 测设备。违纪=取消录用: 戴耳机、切屏开别的网
- 站、周围出现他人或手机、拍照截屏录屏、外接显示器
- 等。客服 400 650 6886。建议在 12/17-12/23 建行体检周之前做
- 掉。
+ （在线测评）\, 窗口 12/14 16:13 - 12/29 16:13\, 本事件为截
+ 止提醒。整体耗时 1.5-2 小时\, 按序作答、不可返回\, 部
+ 分题目有单题限时。入口 https://bsurl.cn/v2/I7Cqc8gX （备用 
+ https://newchinalife.ceping.com/pc?aId=oA8K0lHUSNACmheVjetIUQ== ）\, 通
+ 行证 11260770845014\, 登录邮箱 yumengjiang2026@163.com（必须同
+ 一邮箱）。必须电脑端（不支持手机/Pad）\, Chrome86+\, 摄
+ 像头\, 手持身份证原件拍照存档\, 考前先到 https://assista
+ nt.ceping.com 测设备。违纪=取消录用: 戴耳机、切屏开别
+ 的网站、周围出现他人或手机、拍照截屏录屏、外接显
+ 示器等。客服 400 650 6886。建议在 12/17-12/23 建行体检周
+ 之前做掉。
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
@@ -83,15 +47,15 @@ SUMMARY:🔴 建信基金 在线测评 截止（12/23 00:00 失效，即 12
 LOCATION:在线测评 https://bsurl.cn/v2/pTdwtyqt
 DESCRIPTION:建信基金 2027 校招（客户经理岗流程推进）在线
  测评\, 12/15 21:12 通知。窗口 12/15 21:06 生效 - 12/23 00:00 失
- 效（即 12/22 24:00 前完成）\, 本事件为截止提醒。入口 htt
- ps://bsurl.cn/v2/pTdwtyqt （备用 https://ccbfund.ceping.com/pc?aId=pcQy
- 7Le0/G8dQUbwEsSzlg== ）\, 通行证 14269724427239\, 登录邮箱 yumengj
- iang2026@163.com。Chrome 100+（或 QQ/360 极速）\, 需摄像头+麦
- 克风+稳定网络（≥10Mbps）\, 作答关闭其他网页与微信/QQ\
- , 断网/误关页面可重登续答\, 考前先到 https://assistant.cepi
- ng.com 测设备。避免速度过快或多次中断（判无效）。客
- 服 400-650-6886。窗口跨 12/17-12/23 建行体检周\, 建议 12/16-12
- /17 先做掉。
+ 效（即 12/22 24:00 前完成）\, 本事件为截止提醒。入口 ht
+ tps://bsurl.cn/v2/pTdwtyqt （备用 https://ccbfund.ceping.com/pc?aId=pc
+ Qy7Le0/G8dQUbwEsSzlg== ）\, 通行证 14269724427239\, 登录邮箱 yume
+ ngjiang2026@163.com。Chrome 100+（或 QQ/360 极速）\, 需摄像头+
+ 麦克风+稳定网络（≥10Mbps）\, 作答关闭其他网页与微信
+ /QQ\, 断网/误关页面可重登续答\, 考前先到 https://assistant
+ .ceping.com 测设备。避免速度过快或多次中断（判无效）
+ 。客服 400-650-6886。窗口跨 12/17-12/23 建行体检周\, 建议 1
+ 2/16-12/17 先做掉。
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
@@ -114,13 +78,13 @@ SUMMARY:🔴 招行上海分行 三方协议问卷+体检 截止（12/31
  前完成）
 LOCATION:问卷 https://www.wjx.top/vm/Qse1Pgu.aspx#
 DESCRIPTION:招商银行上海分行 2027 秋招（综合培养生·基础
- 业务方向）三方提交及体检通知\, 12/15 19:14。已成功订立
- 录用通知书\, 请于 12/31 前完成: ① 回复三方协议提交问
- 卷 https://www.wjx.top/vm/Qse1Pgu.aspx# ; ② 打开网盘 https://pan.ba
- idu.com/s/1M_EsB2E2vuOtfOcG2bDpnQ 提取码 6ZYt \, 按要求完成体检
- 。联系: 上海分行人力资源部 career_cmbsh@126.com。建议本周
- 先看网盘体检要求并预约体检；三方协议问卷提交=正式
- 签约动作\, 填前先确认三条 offer 线取舍。
+ 业务方向）三方提交及体检通知\, 12/15 19:14。已成功订
+ 立录用通知书\, 请于 12/31 前完成: ① 回复三方协议提交
+ 问卷 https://www.wjx.top/vm/Qse1Pgu.aspx# ; ② 打开网盘 https://pa
+ n.baidu.com/s/1M_EsB2E2vuOtfOcG2bDpnQ 提取码 6ZYt \, 按要求完成
+ 体检。联系: 上海分行人力资源部 career_cmbsh@126.com。建
+ 议本周先看网盘体检要求并预约体检；三方协议问卷提
+ 交=正式签约动作\, 填前先确认三条 offer 线取舍。
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
@@ -146,11 +110,11 @@ DESCRIPTION:建信基金客户经理岗二面(终面)材料硬截止④/⑤
  : 12/23周三09:00前。课题展示汇报PDF(命名 课题展示汇报-
  姓名-面试岗位): 命题 '从一个细分角度谈如何做好客户
  经理岗' (参考 机构直销/线上渠道/合规满足客户需求)\, 
- 用附件PPT模板\, 关键字号≥24/辅助≥18\, 删模板解释文字
- \, 生僻名词加汉语备注\, 汇报5-8分钟。同时完成在线测
- 评(此前12/15邀请\, 窗口至12/23 00:00失效\, 按12/22 24:00前做
- 完更保险 \; bsurl.cn/v2/pTdwtyqt 通行证14269724427239)。未按时/
- 质量不达标=放弃终面资格。
+ 用附件PPT模板\, 关键字号≥24/辅助≥18\, 删模板解释文
+ 字\, 生僻名词加汉语备注\, 汇报5-8分钟。同时完成在线
+ 测评(此前12/15邀请\, 窗口至12/23 00:00失效\, 按12/22 24:00前
+ 做完更保险 \; bsurl.cn/v2/pTdwtyqt 通行证14269724427239)。未按
+ 时/质量不达标=放弃终面资格。
 BEGIN:VALARM
 TRIGGER:-P2D
 ACTION:DISPLAY
