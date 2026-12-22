@@ -38,38 +38,6 @@ DESCRIPTION:2小时后 新华保险测评截止\, 立即登录 bsurl.cn/v2/
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ccbfund-test-20261223@workbuddy
-DTSTAMP:20261215T160000Z
-DTSTART:20261222T153000Z
-DTEND:20261222T160000Z
-SUMMARY:🔴 建信基金 在线测评 截止（12/23 00:00 失效，即 12
- /22 24:00 前）
-LOCATION:在线测评 https://bsurl.cn/v2/pTdwtyqt
-DESCRIPTION:建信基金 2027 校招（客户经理岗流程推进）在线
- 测评\, 12/15 21:12 通知。窗口 12/15 21:06 生效 - 12/23 00:00 失
- 效（即 12/22 24:00 前完成）\, 本事件为截止提醒。入口 htt
- ps://bsurl.cn/v2/pTdwtyqt （备用 https://ccbfund.ceping.com/pc?aId=pcQy
- 7Le0/G8dQUbwEsSzlg== ）\, 通行证 14269724427239\, 登录邮箱 yumengj
- iang2026@163.com。Chrome 100+（或 QQ/360 极速）\, 需摄像头+麦
- 克风+稳定网络（≥10Mbps）\, 作答关闭其他网页与微信/QQ\
- , 断网/误关页面可重登续答\, 考前先到 https://assistant.cepi
- ng.com 测设备。避免速度过快或多次中断（判无效）。客
- 服 400-650-6886。窗口跨 12/17-12/23 建行体检周\, 建议 12/16-12
- /17 先做掉。
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:今晚24:00 建信基金在线测评失效\, 今天白天必须
- 做完（通行证 14269724427239）
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT2H
-ACTION:DISPLAY
-DESCRIPTION:2小时后 建信基金在线测评失效\, 立即登录 bsurl.
- cn/v2/pTdwtyqt （通行证 14269724427239）
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:cmb-tripartite-health-20261231@workbuddy
 DTSTAMP:20261215T160000Z
 DTSTART:20261231T153000Z
@@ -111,21 +79,22 @@ DESCRIPTION:建信基金客户经理岗二面(终面)材料硬截止④/⑤
  姓名-面试岗位): 命题 '从一个细分角度谈如何做好客户
  经理岗' (参考 机构直销/线上渠道/合规满足客户需求)\, 
  用附件PPT模板\, 关键字号≥24/辅助≥18\, 删模板解释文字
- \, 生僻名词加汉语备注\, 汇报5-8分钟。同时完成在线测
- 评(此前12/15邀请\, 窗口至12/23 00:00失效\, 按12/22 24:00前做
- 完更保险 \; bsurl.cn/v2/pTdwtyqt 通行证14269724427239)。未按时/
- 质量不达标=放弃终面资格。
+ \, 生僻名词加汉语备注\, 汇报5-8分钟。在线测评窗口已
+ 于12/23 00:00失效(是否完成须立即核实\; 未完成立刻登录bs
+ url.cn/v2/pTdwtyqt 或邮件zhaopin@ccbfund.cn/客服400-650-6886请求重
+ 开)。未按时/质量不达标=放弃终面资格。
 BEGIN:VALARM
-TRIGGER:-P2D
+TRIGGER:-PT6H
 ACTION:DISPLAY
-DESCRIPTION:明早09:00 建信基金课题汇报PDF+在线测评截止\, 
- 今天完成主体\, 明早定稿发出
+DESCRIPTION:今天09:00 建信基金课题汇报PDF硬截止\, 立即定稿
+ 发出至zhaopin@ccbfund.cn
 END:VALARM
 BEGIN:VALARM
-TRIGGER:-PT3H
+TRIGGER:-PT1H
 ACTION:DISPLAY
-DESCRIPTION:3小时后09:00 建信基金课题汇报PDF+测评截止\, 立
- 即提交
+DESCRIPTION:1小时后09:00 建信基金课题汇报PDF硬截止\, 立即
+ 提交
 END:VALARM
 END:VEVENT
 END:VCALENDAR
+
