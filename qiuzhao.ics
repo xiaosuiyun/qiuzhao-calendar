@@ -59,8 +59,8 @@ DESCRIPTION:建信基金 2027 校招（客户经理岗流程推进）在线
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:明天24:00 建信基金在线测评失效\, 没做明天白天
- 必须做完（通行证 14269724427239）
+DESCRIPTION:今晚24:00 建信基金在线测评失效\, 今天白天必须
+ 做完（通行证 14269724427239）
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT2H
@@ -118,8 +118,8 @@ DESCRIPTION:建信基金客户经理岗二面(终面)材料硬截止④/⑤
 BEGIN:VALARM
 TRIGGER:-P2D
 ACTION:DISPLAY
-DESCRIPTION:后天09:00 建信基金课题汇报PDF+在线测评截止\, 
- 跨体检周\, 今明起稿
+DESCRIPTION:明早09:00 建信基金课题汇报PDF+在线测评截止\, 
+ 今天完成主体\, 明早定稿发出
 END:VALARM
 BEGIN:VALARM
 TRIGGER:-PT3H
