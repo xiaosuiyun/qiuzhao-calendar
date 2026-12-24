@@ -6,7 +6,7 @@ X-WR-CALNAME:秋招笔面安排
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:newchinalife-test-20261229@workbuddy
-DTSTAMP:20261215T160000Z
+DTSTAMP:20261224T015400Z
 DTSTART:20261229T071300Z
 DTEND:20261229T081300Z
 SUMMARY:🔴 新华保险 全国统一笔试 截止（16:13，考前留足1
@@ -22,8 +22,7 @@ DESCRIPTION:新华保险（新华人寿）2027 届校招 全国统一笔试
  头\, 手持身份证原件拍照存档\, 考前先到 https://assistant.c
  eping.com 测设备。违纪=取消录用: 戴耳机、切屏开别的网
  站、周围出现他人或手机、拍照截屏录屏、外接显示器
- 等。客服 400 650 6886。建议在 12/17-12/23 建行体检周之前做
- 掉。
+ 等。客服 400 650 6886。建议在 12/24-12/26 完成。
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
@@ -39,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cmb-tripartite-health-20261231@workbuddy
-DTSTAMP:20261215T160000Z
+DTSTAMP:20261224T015400Z
 DTSTART:20261231T153000Z
 DTEND:20261231T160000Z
 SUMMARY:🔴 招行上海分行 三方协议问卷+体检 截止（12/31 
@@ -50,9 +49,9 @@ DESCRIPTION:招商银行上海分行 2027 秋招（综合培养生·基础
  录用通知书\, 请于 12/31 前完成: ① 回复三方协议提交问
  卷 https://www.wjx.top/vm/Qse1Pgu.aspx# ; ② 打开网盘 https://pan.ba
  idu.com/s/1M_EsB2E2vuOtfOcG2bDpnQ 提取码 6ZYt \, 按要求完成体检
- 。联系: 上海分行人力资源部 career_cmbsh@126.com。建议本周
- 先看网盘体检要求并预约体检；三方协议问卷提交=正式
- 签约动作\, 填前先确认三条 offer 线取舍。
+ 。联系: 上海分行人力资源部 career_cmbsh@126.com。请尽快看
+ 网盘体检要求并预约体检；三方协议问卷提交=正式签约
+ 动作\, 填前先确认三条 offer 线取舍。
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
@@ -64,33 +63,6 @@ TRIGGER:-PT2H
 ACTION:DISPLAY
 DESCRIPTION:2小时后 招行三方协议问卷+体检截止\, 立即处理
  （问卷 https://www.wjx.top/vm/Qse1Pgu.aspx#）
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ccbfund-keti-bujiu-20261223@workbuddy
-DTSTAMP:20261223T044800Z
-DTSTART:20261223T050000Z
-DTEND:20261223T060000Z
-SUMMARY:🔴🔴 立即补救：建信基金课题PDF(9:00已过)+测评+
- 建行体检
-LOCATION:邮件 zhaopin@ccbfund.cn / ccb2026xyzp@163.com
-DESCRIPTION:12/23 12:48 午间紧急补救提醒（9:00 建信课题PDF硬
- 截止已过约3h48m）: ① 若未交\, 立刻补发课题展示汇报PDF
- (命名 课题展示汇报-姓名-面试岗位)至 zhaopin@ccbfund.cn\, 
- 并附说明请求保留终面资格; 已交则核对凭证。② 建信
- 在线测评 12/23 00:00 已失效约12.8h\, 核实是否已提交; 未做
- 立刻登录 bsurl.cn/v2/pTdwtyqt(通行证14269724427239) 或邮件 zhaop
- in@ccbfund.cn/客服400-650-6886 请求重开(可与课题补发邮件合
- 并)。③ 建行上海差额体检窗口今天12/23最后一天\, 7:30-9:
- 00已过; 核实赴检与预约结果\, 错过或未约上立即邮件 ccb
- 2026xyzp@163.com/电话13113420007 请求保留资格。④ 建信终面
- 材料12/18 09:00已过约123.8h、怡安测评12/18 10:41已过约122.1h\
- , 补救结果待回填。
-BEGIN:VALARM
-TRIGGER:-PT5M
-ACTION:DISPLAY
-DESCRIPTION:立即补救: 建信课题PDF补发+建信测评核实+建行
- 体检预约/赴检核实
 END:VALARM
 END:VEVENT
 END:VCALENDAR
